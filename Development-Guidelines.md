@@ -42,7 +42,7 @@ Check-ins with EMPTY documentation tags are _not_ allowed.
 When adding or moving code, or making significant modifications, add normal comments with your name followed by a brief description of what you've done and why. If not appropriate to put this in the code, place it in the comment of your check-in.
 
 Example:
-    // 2012-01-31: Yomodo; Moved to: Filesystem\Enumerations\GetFileExInfoStandard.cs as Win32FileAttributeData struct.
+<br />`// 2012-01-31: Yomodo; Moved to: Filesystem\Enumerations\GetFileExInfoStandard.cs as Win32FileAttributeData struct.`
 
 
 When fixing a significant bug or adding new functionality add information about this in the Changelog.txt file.
