@@ -39,7 +39,7 @@ Because of this rule, missing documentation is treated as errors when building.
 Check-ins with EMPTY documentation tags are _not_ allowed.
 
 ### Document significant changes in code
-When adding or moving code, or making significant modifications  add normal comments with your name followed by e brief description of what you've done and why. If not appropriate to put this in the code, place it in the comment of your check-in.
+When adding or moving code, or making significant modifications, add normal comments with your name followed by a brief description of what you've done and why. If not appropriate to put this in the code, place it in the comment of your check-in.
 
 Example:
     // 2012-01-31: Yomodo; Moved to: Filesystem\Enumerations\GetFileExInfoStandard.cs as Win32FileAttributeData struct.
