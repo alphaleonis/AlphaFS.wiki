@@ -1,6 +1,20 @@
 ## Overview
 AlphaFS is a library that replicates the well-known interfaces and style of classes used for file system access in the .NET framework, but adds additional capabilities within this realm. AlphaFS is not simply a P/Invoke wrapper and should not expose native API's directly, but rather convert them into the familiar .NET style.
 
+## Working with this repository
+
+### Always work on an Issue
+Avoid doing work that is not associated with an issue describing what you are working on. If no issue exists, create one.
+
+### When starting work on an Issue
+When starting working on an Issue, always tag it as "In Progress". If possible also assign it to yourself. 
+
+### Associate commits with issues
+Always associate your commits with the issue you are working on. For more information about how to automatically close an issue when committing, see https://help.github.com/articles/closing-issues-via-commit-messages/
+
+### Always create pull-request for new features and breaking changes
+If introducing a new feature or creating breaking changes, *always* create a Pull-request and have another member on the team review the commit before merging.
+
 ## Writing Code
 
 ### Text Editor Settings
@@ -38,14 +52,10 @@ This also means do not use default parameters as long as we target a framework p
 ### Run Code Analysis
 Run CodeAnalysis (or FxCop) using the supplied ruleset before any check-in. There must be no CodeAnlysis warnings. If you need to suppress a warning, suppress it in code and add a justification to the attribute.
 
-### Use Work-Items (issues)
-
-Always associate a check-in with a work-item. Set the work item as 'Active' when you're actively working on it, and Close the work item when you are done with it. Also set the iteration path (or 'Release') when creating work items so we know the planned release for them. 
-
 ### Write Tests
 Whenever applicable unit tests should be written for any new or modified functionality. 
 
 Note that the term "unit test" is used quite loosely here and does not necessarily mean a _pure_ unit test. With a "unit test" we refer to any automated test that is written in the MSTest framework. Most of these tests would probably be better categorized as "integration tests" rather than pure unit tests.
 
-### Run all tests before check-in
-Before checking in any modifications to the code base, run all unit tests and make sure they pass before checking in.
+### Run all tests before push
+Before pushing any modifications to the code base, run all unit tests and make sure they pass before checking in.
