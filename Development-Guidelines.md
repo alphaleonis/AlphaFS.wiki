@@ -15,6 +15,9 @@ Always associate your commits with the issue you are working on. For more inform
 ### Always create pull-request for new features and breaking changes
 If introducing a new feature or creating breaking changes, *always* create a Pull-request and have another member on the team review the commit before merging.
 
+### Don't work on the master branch
+Avoid working directly on the master branch. Always create a new branch when starting work on an issue, and prefer pushing that branch and creating a pull request to checking in directly on the master branch. (Exception is for minor changes)
+
 ## Writing Code
 
 ### Text Editor Settings
