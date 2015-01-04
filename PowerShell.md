@@ -1,3 +1,7 @@
+Make sure that AlphaFS.dll is not blocked (because of archive download).
+<br />Check file Properties > Details and click button "Unblock" if shown.
+
+<br />
 Minimal usage would be something like:
 
 
