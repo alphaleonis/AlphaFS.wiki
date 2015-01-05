@@ -24,7 +24,7 @@ If you'd prefer a shorter reference, assign the full namespace to a PowerShell v
     $AlphaFSDir::EnumerateDirectories('C:\')
 
 
-Example File.GetFileSystemEntryInfo():
+Example: Use File.GetFileSystemEntryInfo() on a file:
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
     $fsei
@@ -42,3 +42,22 @@ Example File.GetFileSystemEntryInfo():
     LastAccessed      : 2-12-2014 18:33:10
     LastModified      : 29-10-2014 03:16:10
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
+
+Example: Use File.GetFileSystemEntryInfo() on a directory:
+
+    $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
+    $fsei
+
+    AlternateFileName :
+    Attributes        : Directory
+    Created           : 22-8-2013 15:36:15
+    FileName          : Windows
+    FileSize          : 0
+    FullPath          : C:\WINDOWS
+    IsDirectory       : True
+    IsMountPoint      : False
+    IsReparsePoint    : False
+    IsSymbolicLink    : False
+    LastAccessed      : 28-12-2014 00:54:51
+    LastModified      : 28-12-2014 00:54:51
+    LongFullPath      : \\?\C:\WINDOWS
