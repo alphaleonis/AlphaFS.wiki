@@ -24,7 +24,7 @@ If you'd prefer a shorter reference, assign the full namespace to a PowerShell v
     $AlphaFSDir::EnumerateDirectories('C:\')
 
 
-Example: Use File.GetFileSystemEntryInfo() on a file:
+Example: Get a FileSystemEntryInfo instance of a file:
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
 
@@ -52,7 +52,7 @@ Example: Use File.GetFileSystemEntryInfo() on a file:
     LastModified      : 29-10-2014 03:16:10
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
 
-Example: Use File.GetFileSystemEntryInfo() on a directory:
+Example: Get a FileSystemEntryInfo instance of a directory:
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
     $fsei
@@ -70,3 +70,15 @@ Example: Use File.GetFileSystemEntryInfo() on a directory:
     LastAccessed      : 28-12-2014 00:54:51
     LastModified      : 28-12-2014 00:54:51
     LongFullPath      : \\?\C:\WINDOWS
+
+Example: Copy a directory recursively:
+
+     #Set copy options.
+     $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
+
+     #Set source and destination directories.
+     $source = 'C:\sourceDir'
+     $destination = 'C:\destinationDir'
+
+     #Copy directory recursively.
+     [Alphaleonis.Win32.Filesystem.Directory]::Copy1($source, $destination, $copyOptions)
