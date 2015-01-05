@@ -1,9 +1,8 @@
 Make sure that AlphaFS.dll is not blocked (because of archive download).
 <br />Check file Properties > Details and click button "Unblock" if shown.
 
-<br />
-Minimal usage would be something like:
 
+<br />**Loading AlphaFS.dll**
 
     #Load AlphaFS, method 1
     Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
@@ -25,7 +24,7 @@ And then use the short form:
     $AlphaFSDir::EnumerateDirectories('C:\')
 
 
-Example: Get a FileSystemEntryInfo instance of a file:
+**Example: Get a FileSystemEntryInfo instance of a file**
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
     
@@ -52,7 +51,7 @@ Example: Get a FileSystemEntryInfo instance of a file:
     LastModified      : 29-10-2014 03:16:10
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
 
-Example: Get a FileSystemEntryInfo instance of a directory:
+**Example: Get a FileSystemEntryInfo instance of a directory**
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
     $fsei
@@ -71,7 +70,7 @@ Example: Get a FileSystemEntryInfo instance of a directory:
     LastModified      : 28-12-2014 00:54:51
     LongFullPath      : \\?\C:\WINDOWS
 
-Example: Get a DirectoryInfo instance of a directory:
+**Example: Get a DirectoryInfo instance of a directory**
 
     $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
@@ -101,9 +100,7 @@ Example: Get a DirectoryInfo instance of a directory:
     LengthStreams     : 384
     Transaction       :
 
-    #Note that the AlphaFS implementation of DirectoryInfo contains the LengthStreams property.
-
-Example: Copy a directory recursively:
+**Example: Copy a directory recursively**
 
      #Set copy options.
      $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
