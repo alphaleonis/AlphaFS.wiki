@@ -119,7 +119,7 @@ Copy directory recursively using a DirectoryInfo instance:
      $dirInfo.CopyTo1($destination)
      $dirInfo.CopyTo1($destination, $copyOptions)
 
-Example Copy1 Exception:
+Example Copy1 Exception (missing source directory):
 
      Exception calling "Copy1" with "3" argument(s): "(3) The system cannot find the path specified: [\\?\C:\sourceDir]"
      At line:1 char:2
