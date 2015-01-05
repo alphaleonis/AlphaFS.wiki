@@ -101,6 +101,8 @@ Example: Get a DirectoryInfo instance of a directory:
     LengthStreams     : 384
     Transaction       :
 
+    #Note that the AlphaFS implementation of DirectoryInfo contains the LengthStreams property.
+
 Example: Copy a directory recursively:
 
      #Set copy options.
