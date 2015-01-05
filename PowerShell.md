@@ -4,19 +4,19 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
 
 <br />**Loading AlphaFS.dll**
 
-    #Load AlphaFS, method 1
+    # Load AlphaFS, method 1.
     Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
 
-    #Load AlphaFS, method 2
+    # Load AlphaFS, method 2.
     [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
 
-    #Use AlphaFS function
+    # Enumerate root directories of C:\ drive.
     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories('C:\')
 
 
 If you'd prefer a shorter reference, assign the full namespace to a PowerShell variable:
 
-    #Assign namespace to a variable
+    # Assign namespace to a variable.
     $AlphaFSDir = Alphaleonis.Win32.Filesystem.Directory
 
 And then use the short form:
@@ -102,14 +102,14 @@ And then use the short form:
 
 <br />**Example: Copy a directory recursively**
 
-     #Set copy options.
+     # Set copy options.
      $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
 
-     #Set source and destination directories.
+     # Set source and destination directories.
      $source = 'C:\sourceDir'
      $destination = 'C:\destinationDir'
 
-     #Copy directory recursively.
+     # Copy directory recursively.
      [Alphaleonis.Win32.Filesystem.Directory]::Copy1($source, $destination, $copyOptions)
 
 
