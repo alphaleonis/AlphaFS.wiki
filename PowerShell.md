@@ -24,7 +24,7 @@ And then use the short form:
     $AlphaFSDir::EnumerateDirectories('C:\')
 
 
-**Example: Get a FileSystemEntryInfo instance of a file**
+<br />**Example: Get a FileSystemEntryInfo instance of a file**
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
     
@@ -51,7 +51,7 @@ And then use the short form:
     LastModified      : 29-10-2014 03:16:10
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
 
-**Example: Get a FileSystemEntryInfo instance of a directory**
+<br />**Example: Get a FileSystemEntryInfo instance of a directory**
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
     $fsei
@@ -70,7 +70,7 @@ And then use the short form:
     LastModified      : 28-12-2014 00:54:51
     LongFullPath      : \\?\C:\WINDOWS
 
-**Example: Get a DirectoryInfo instance of a directory**
+<br />**Example: Get a DirectoryInfo instance of a directory**
 
     $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
@@ -100,7 +100,7 @@ And then use the short form:
     LengthStreams     : 384
     Transaction       :
 
-**Example: Copy a directory recursively**
+<br />**Example: Copy a directory recursively**
 
      #Set copy options.
      $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
