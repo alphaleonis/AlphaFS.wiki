@@ -27,6 +27,15 @@ If you'd prefer a shorter reference, assign the full namespace to a PowerShell v
 Example: Use File.GetFileSystemEntryInfo() on a file:
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
+
+    
+    $fsei.GetType()
+
+    IsPublic IsSerial Name                                     BaseType
+    -------- -------- ----                                     --------
+    True     True     FileSystemEntryInfo                      System.Object
+
+    
     $fsei
 
     AlternateFileName :
