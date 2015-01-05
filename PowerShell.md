@@ -20,7 +20,8 @@ If you'd prefer a shorter reference, assign the full namespace to a PowerShell v
     #Assign namespace to a variable
     $AlphaFSDir = Alphaleonis.Win32.Filesystem.Directory
 
-    And then use the short form:
+And then use the short form:
+
     $AlphaFSDir::EnumerateDirectories('C:\')
 
 
