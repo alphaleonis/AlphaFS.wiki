@@ -15,7 +15,7 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories('C:\')
 
 
-If you'd prefer a shorter reference, assign the full namespace to a PowerShell variable:
+If you prefer a shorter reference, assign the full namespace to a PowerShell variable:
 
     # Assign namespace to a variable.
     $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
