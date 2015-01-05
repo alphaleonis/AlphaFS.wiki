@@ -118,3 +118,12 @@ Copy directory recursively using a DirectoryInfo instance:
 
      $dirInfo.CopyTo1($destination)
      $dirInfo.CopyTo1($destination, $copyOptions)
+
+Example Exception:
+
+     Exception calling "Copy1" with "3" argument(s): "(3) The system cannot find the path specified: [\\?\C:\sourceDir]"
+     At line:1 char:2
+     +  [Alphaleonis.Win32.Filesystem.Directory]::Copy1($source, $destination, $copyOpt ...
+     + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+         + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+         + FullyQualifiedErrorId : DirectoryNotFoundException
