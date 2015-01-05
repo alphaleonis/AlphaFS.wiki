@@ -28,7 +28,6 @@ And then use the short form:
 Example: Get a FileSystemEntryInfo instance of a file:
 
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
-
     
     $fsei.GetType()
 
@@ -71,6 +70,36 @@ Example: Get a FileSystemEntryInfo instance of a directory:
     LastAccessed      : 28-12-2014 00:54:51
     LastModified      : 28-12-2014 00:54:51
     LongFullPath      : \\?\C:\WINDOWS
+
+Example: Get a DirectoryInfo instance of a directory:
+
+    $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
+    
+    $dirInfo.GetType()
+
+    IsPublic IsSerial Name                                     BaseType
+    -------- -------- ----                                     --------
+    True     True     DirectoryInfo                            Alphaleonis.Win32.Filesystem.FileSystemInfo
+
+    
+    $dirInfo
+
+    Exists            : True
+    Name              : WINDOWS
+    Parent            :
+    Root              : C:\
+    Attributes        : Directory
+    CreationTime      : 22-8-2013 15:36:15
+    CreationTimeUtc   : 22-8-2013 13:36:15
+    Extension         :
+    FullName          : C:\WINDOWS
+    LastAccessTime    : 28-12-2014 00:54:51
+    LastAccessTimeUtc : 27-12-2014 23:54:51
+    LastWriteTime     : 28-12-2014 00:54:51
+    LastWriteTimeUtc  : 27-12-2014 23:54:51
+    EntryInfo         : Alphaleonis.Win32.Filesystem.FileSystemEntryInfo
+    LengthStreams     : 384
+    Transaction       :
 
 Example: Copy a directory recursively:
 
