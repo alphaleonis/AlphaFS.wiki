@@ -116,7 +116,7 @@ Example: Copy a directory recursively:
      [Alphaleonis.Win32.Filesystem.Directory]::Copy1($source, $destination, $copyOptions)
 
 
-Copy recursively using a DirectoryInfo instance:
+Copy directory recursively using a DirectoryInfo instance:
 
      $dirInfo.CopyTo1($destination)
      $dirInfo.CopyTo1($destination, $copyOptions)
