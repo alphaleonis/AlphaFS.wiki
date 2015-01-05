@@ -10,7 +10,7 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
     # Load AlphaFS, method 2.
     [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
 
-    # Enumerate root directories of C:\ drive.
+    # Enumerate root directories of C: drive.
     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories('C:\')
 
 
