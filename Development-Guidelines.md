@@ -57,6 +57,7 @@ Run CodeAnalysis (or FxCop) using the supplied ruleset before any check-in. Ther
 
 ### Write Tests
 Whenever applicable unit tests should be written for any new or modified functionality. 
+Always include tests that also work with (Long) UNC paths.
 
 Note that the term "unit test" is used quite loosely here and does not necessarily mean a _pure_ unit test. With a "unit test" we refer to any automated test that is written in the MSTest framework. Most of these tests would probably be better categorized as "integration tests" rather than pure unit tests.
 
