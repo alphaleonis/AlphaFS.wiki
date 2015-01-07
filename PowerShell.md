@@ -142,5 +142,5 @@ Example Copy1() Exception (missing source directory):
      C:\Windows\assembly
 
 
-     # Get all folders starting from network.
-     $AlphaFSDir::EnumerateDirectories('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
+     # Get all files ands folders from network share.
+     $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
