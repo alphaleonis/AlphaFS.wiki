@@ -128,7 +128,6 @@ Example Copy1() Exception (missing source directory):
          + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
          + FullyQualifiedErrorId : DirectoryNotFoundException
 
-
 <br />**Example: Enumerate files and directories**
 
      # Get all folders starting with 'a'
@@ -144,3 +143,8 @@ Example Copy1() Exception (missing source directory):
 
      # Get all files ands folders from network share.
      $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
+
+<br />**Example: Copy file**
+
+     # Get all folders starting with 'a'
+     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
