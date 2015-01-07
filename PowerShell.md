@@ -129,7 +129,7 @@ Example Copy1() Exception (missing source directory):
          + FullyQualifiedErrorId : DirectoryNotFoundException
 
 
-<br />**Example: Enumerate files and directories recursively**
+<br />**Example: Enumerate files and directories**
 
      # Get all folders starting with 'a'
      [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
