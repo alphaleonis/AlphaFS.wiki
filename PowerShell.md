@@ -127,3 +127,20 @@ Example Copy1() Exception (missing source directory):
      + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
          + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
          + FullyQualifiedErrorId : DirectoryNotFoundException
+
+
+<br />**Example: Enumerate files and directories recursively**
+
+     # Get all folders starting with 'a'
+     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories('C:\Windows', 'a*')
+
+     C:\Windows\addins
+     C:\Windows\ADFS
+     C:\Windows\AppCompat
+     C:\Windows\apppatch
+     C:\Windows\AppReadiness
+     C:\Windows\assembly
+
+
+     # Get all folders starting from network.
+     $AlphaFSDir::EnumerateDirectories('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
