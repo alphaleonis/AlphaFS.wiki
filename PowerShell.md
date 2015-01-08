@@ -156,3 +156,30 @@ Example Copy() Exception (missing source directory):
 
      # Remove file, use path as is.
      [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Temp\file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
+
+<br />**Example: Operating System information**
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::IsServer
+     False
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::IsWow64Process
+     False
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::OSVersion
+     Major  Minor  Build  Revision
+     -----  -----  -----  --------
+     6      3      9600   0
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::ProcessorArchitecture
+     X64
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::ServicePackVersion
+     Major  Minor  Build  Revision
+     -----  -----  -----  --------
+     0      0      -1     -1
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::VersionName
+     Windows81
+
+     PS C:\> [Alphaleonis.Win32.OperatingSystem]::IsAtLeast([Alphaleonis.Win32.OperatingSystem+EnumOsName]::WindowsServer2003)
+     True
