@@ -146,5 +146,5 @@ Example Copy1() Exception (missing source directory):
 
 <br />**Example: Copy file**
 
-     # Get all folders starting with 'a'
-     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
+     # Copy file.
+     [Alphaleonis.Win32.Filesystem.File]::Copy('oldFile.txt', 'newFile.txt')
