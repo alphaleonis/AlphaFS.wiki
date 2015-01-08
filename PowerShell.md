@@ -133,7 +133,7 @@ Example Copy() Exception (missing source directory):
 
 <br />**Example: Enumerate files and directories**
 
-     # Get all root folders from Windows folder, starting with 'a'
+     # Get all root folders from the Windows folder, starting with an 'a'
      [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
 
      C:\Windows\addins
