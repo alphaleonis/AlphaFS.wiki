@@ -150,9 +150,9 @@ Example Copy() Exception (missing source directory):
 <br />**Example: Copy file**
 
      # Copy file.
-     [Alphaleonis.Win32.Filesystem.File]::Copy('oldFile.txt', 'newFile.txt')
+     [Alphaleonis.Win32.Filesystem.File]::Copy('C:\Folder\oldFile.txt', 'D:\Folder\newFile.txt')
 
 <br />**Example: Remove file with a trailing space in the file name**
 
      # Remove file, use path as is.
-     [Alphaleonis.Win32.Filesystem.File]::Delete('file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
+     [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Temp\file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
