@@ -101,6 +101,9 @@ And then use the short form:
     LengthStreams     : 384
     Transaction       :
 
+    # Notice the AlphaFS implementation of property LengthStreams,
+    # this is the real directory size due to NTFS alternate data streams (ADS).
+
 <br />**Example: Copy a directory recursively**
 
      # Set copy options.
