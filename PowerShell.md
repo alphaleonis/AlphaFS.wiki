@@ -152,4 +152,4 @@ Example Copy1() Exception (missing source directory):
 <br />**Example: Remove file with a trailing space in the file name**
 
      # Copy file.
-     [Alphaleonis.Win32.Filesystem.File]::Delete('fileTrailingSpace '', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
+     [Alphaleonis.Win32.Filesystem.File]::Delete('fileTrailingSpace', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
