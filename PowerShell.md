@@ -73,8 +73,8 @@ And then use the short form:
 
 <br />**Example: Get a DirectoryInfo instance of a directory**
 
-    # Notice the AlphaFS implementation of property LengthStreams,
-    # this is the real directory size due to NTFS alternate data streams (ADS).
+    # Notice the AlphaFS implementation of property LengthStreams.
+    # This is the real directory size due to NTFS alternate data streams (ADS).
 
     $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
