@@ -151,7 +151,7 @@ Example Copy() Exception (missing source directory):
      # Get all files and folders from a network share.
      $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
 
-<br />**Example: Copy file**
+<br />**Example: Copy a file**
 
      # Copy file.
      [Alphaleonis.Win32.Filesystem.File]::Copy('C:\Folder\oldFile.txt', 'D:\Folder\newFile.txt')
