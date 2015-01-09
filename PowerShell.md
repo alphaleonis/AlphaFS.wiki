@@ -27,6 +27,7 @@ And then use the short form:
 
 <br />**Example: Get a FileSystemEntryInfo instance of a file**
 
+    # Get a FileSystemEntryInfo object.
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
     
     $fsei.GetType()
