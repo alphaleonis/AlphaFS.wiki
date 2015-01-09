@@ -25,7 +25,7 @@ And then use the short form:
     $AlphaFSDir::EnumerateDirectories('C:\')
 
 
-<br />**Example: Get a FileSystemEntryInfo instance of a file**
+<br />**Example: Get a FileSystemEntryInfo object of a file**
 
     # Get a FileSystemEntryInfo object of a file.
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
@@ -53,7 +53,7 @@ And then use the short form:
     LastModified      : 29-10-2014 03:16:10
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
 
-<br />**Example: Get a FileSystemEntryInfo instance of a directory**
+<br />**Example: Get a FileSystemEntryInfo object of a directory**
 
     # Get a FileSystemEntryInfo object of a directory.
     $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
@@ -73,12 +73,13 @@ And then use the short form:
     LastModified      : 28-12-2014 00:54:51
     LongFullPath      : \\?\C:\WINDOWS
 
-<br />**Example: Get a DirectoryInfo instance of a directory**
+<br />**Example: Get a DirectoryInfo object of a directory**
 
     # Notice the AlphaFS implementation of property LengthStreams.
     # This is the real size of the directory file system object,
     # due to NTFS alternate data streams (ADS).
 
+    # Get a DirectoryInfo object of a directory.
     $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
     $dirInfo.GetType()
