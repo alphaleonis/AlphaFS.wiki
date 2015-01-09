@@ -157,7 +157,7 @@ Example Copy() Exception (missing source directory):
 
      # Remove file, use path as is.
      # .NET does not allow for a file name to end with a space or a dot.
-     # Use the [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath to bypass this.
+     # Use the [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath parameter to bypass this.
 
      [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Temp\file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
 
