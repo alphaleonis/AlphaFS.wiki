@@ -78,6 +78,8 @@ The so called *"unit tests"* of AlphaFS are mostly *integration tests* rather th
 * **√ DO** create an issue detailing the changes you are about to make before starting work on them.
 * **√ DO** add the `In Progress` label to any issue that you've started working on, and assign it to yourself.
 * **√ DO** associate your commits with the issue you are working on. For more information about how to automatically close an issue when committing, see https://help.github.com/articles/closing-issues-via-commit-messages/
+* **√ DO** write some information about what you have done in your commit messages. 
+   * Just writing "WIP" or "temp" or something does makes it more difficult to browse history.
 
 ## For contributors with write access to the repository
 * **AVOID** pushing changes directly to the **master** branch.
