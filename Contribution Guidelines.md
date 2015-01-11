@@ -25,7 +25,14 @@ AlphaFS is a library that replicates the well-known interfaces and style of clas
 * **√ DO** use the original name of internal structures/classes/enumerations/members that represent native Win32 objects.
 	* For example use `WIN32_STREAM_ID` for an internal structure representing the Win32 structure with the same name, instead of `Win32StreamId`.
 	* Keep the names of members of structures as defined in the Win32-API as well.
- 
+
+## Regions
+* **√ DO** use regions to group various parts of a class together.
+   * For example having one region for properties, one for methods etc.
+* **AVOID** using nested regions. 
+   * Nested regions makes navigating the code slower and more cumbersome. The automatic collapsing of methods and comments in Visual Studio is usually good enough.
+   * Prefer splitting class into multiple files instead, or using comments. 
+
 ## Resources
 * **√ DO** use resources (resx) to refer to any strings that are messages that may be displayed to a user.
 
