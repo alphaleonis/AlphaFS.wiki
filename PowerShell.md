@@ -75,10 +75,6 @@ And then use the short form:
 
 <br />**Example: Get a DirectoryInfo object of a directory**
 
-    # Notice the AlphaFS implementation of property LengthStreams.
-    # This is the real size of the directory file system object,
-    # due to NTFS alternate data streams (ADS).
-
     # Get a DirectoryInfo object of a directory.
     $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
@@ -105,7 +101,6 @@ And then use the short form:
     LastWriteTime     : 28-12-2014 00:54:51
     LastWriteTimeUtc  : 27-12-2014 23:54:51
     EntryInfo         : Alphaleonis.Win32.Filesystem.FileSystemEntryInfo
-    LengthStreams     : 384
     Transaction       :
 
 <br />**Example: Copy a directory recursively**
