@@ -100,7 +100,7 @@ And then use the short form:
     LastAccessTimeUtc : 27-12-2014 23:54:51
     LastWriteTime     : 28-12-2014 00:54:51
     LastWriteTimeUtc  : 27-12-2014 23:54:51
-    EntryInfo         : Alphaleonis.Win32.Filesystem.FileSystemEntryInfo
+    EntryInfo         : None
     Transaction       :
 
 <br />**Example: Copy a directory recursively**
