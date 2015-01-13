@@ -4,10 +4,10 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
 
 <br />**Loading AlphaFS.dll**
 
-    # Load AlphaFS, method 1.
+    # Load AlphaFS (Method 1).
     Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
 
-    # Load AlphaFS, method 2.
+    # Load AlphaFS (Method 2).
     [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
 
     
