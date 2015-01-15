@@ -132,6 +132,22 @@ A plethora of methods (functions) is available, be sure to explore them all!
     EntryInfo         : None
     Transaction       :
 
+<br />**Example: Enumerate files and directories**
+
+     # Get all root folders from the Windows folder, starting with an 'a'
+     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
+
+     C:\Windows\addins
+     C:\Windows\ADFS
+     C:\Windows\AppCompat
+     C:\Windows\apppatch
+     C:\Windows\AppReadiness
+     C:\Windows\assembly
+
+
+     # Get all files and folders from a network share.
+     $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
+
 <br />**Example: Copy a directory recursively**
 
      # Set copy options.
@@ -158,22 +174,6 @@ Example Copy() Exception (missing source directory):
      + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
          + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
          + FullyQualifiedErrorId : DirectoryNotFoundException
-
-<br />**Example: Enumerate files and directories**
-
-     # Get all root folders from the Windows folder, starting with an 'a'
-     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
-
-     C:\Windows\addins
-     C:\Windows\ADFS
-     C:\Windows\AppCompat
-     C:\Windows\apppatch
-     C:\Windows\AppReadiness
-     C:\Windows\assembly
-
-
-     # Get all files and folders from a network share.
-     $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
 
 <br />**Example: Copy a file**
 
