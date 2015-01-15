@@ -16,7 +16,7 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
     ---    -------        --------
     False  v4.0.30319     C:\AlphaFS\AlphaFS.dll
 
-<br />**AlphaFS Namespaces**
+<br />**AlphaFS Methods (Functions)**
     
     # Available AlphaFS namespaces.
     # [Alphaleonis.Win32.Filesystem]
@@ -35,6 +35,8 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
     CountFileSystemObjects           Method     static long CountFileSystemObjects(string path, Alphaleonis.Win32.Filesy...
     CreateDirectory                  Method     static Alphaleonis.Win32.Filesystem.DirectoryInfo CreateDirectory(string...
     ...
+
+A plethora of functions is available, be sure to explore them all :)
 
 <br />**AlphaFS References**
 
