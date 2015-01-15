@@ -8,22 +8,45 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
     Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
 
     # Load AlphaFS (Method 2).
-    [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
+    # Returns an System.Reflection.Assembly instance.
+    $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
+    $assembly
 
+    GAC    Version        Location
+    ---    -------        --------
+    False  v4.0.30319     C:\AlphaFS\AlphaFS.dll
+
+<br />**AlphaFS Namespaces**
     
-    # Enumerate root directories of C: drive.
-    [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories('C:\')
+    # Available AlphaFS namespaces.
+    # [Alphaleonis.Win32.Filesystem]
+    # [Alphaleonis.Win32.Network]
+    # [Alphaleonis.Win32.Security]
 
+    # Show static methods from Directory class.
+    [Alphaleonis.Win32.Filesystem.Directory] | gm -Static
 
-If you prefer a shorter reference, assign the full namespace to a PowerShell variable:
+    TypeName: Alphaleonis.Win32.Filesystem.Directory
 
-    # Assign namespace to a variable.
+    Name                             MemberType Definition
+    ----                             ---------- ----------
+    Compress                         Method     static void Compress(string path, Alphaleonis.Win32.Filesystem.Directory...
+    Copy                             Method     static void Copy(string sourcePath, string destinationPath), static void...
+    CountFileSystemObjects           Method     static long CountFileSystemObjects(string path, Alphaleonis.Win32.Filesy...
+    CreateDirectory                  Method     static Alphaleonis.Win32.Filesystem.DirectoryInfo CreateDirectory(string...
+    ...
+
+<br />**AlphaFS References**
+
+    # Call the CreateDirectory() method from the Directory class.
+    [Alphaleonis.Win32.Filesystem.Directory]::CreateDirectory('C:\MyFolder')
+
+    # If you prefer a shorter reference, assign the full namespace to a PowerShell variable.
     $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
 
-And then use the short form:
-
-    $AlphaFSDir::EnumerateDirectories('C:\')
-
+    # And then use the short form:
+    # Created compressed directory.
+    $AlphaFSDir::CreateDirectory('C:\MyCompressedFolder', $true)
 
 <br />**Example: Get a FileSystemEntryInfo object of a file**
 
