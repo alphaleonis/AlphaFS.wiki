@@ -44,7 +44,7 @@ Make sure that AlphaFS.dll is not blocked (because of archive download).
     # If you prefer a shorter reference, assign the full namespace to a PowerShell variable.
     $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
 
-    # And then use the short form:
+    # And then use the short form.
     # Created compressed directory.
     $AlphaFSDir::CreateDirectory('C:\MyCompressedFolder', $true)
 
