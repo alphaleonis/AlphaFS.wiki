@@ -1,5 +1,5 @@
 # Writing Code
-This section documents various rules for how to write code when contributing to AlphaFS.
+This section contains guidelines for how to write code when contributing to AlphaFS.
 
 ## Overview
 AlphaFS is a library that replicates the well-known interfaces and style of classes used for file system access in the .NET framework, but adds additional capabilities within this realm. AlphaFS is not simply a P/Invoke wrapper and should not expose native API's directly, but rather convert them into the familiar .NET style.
