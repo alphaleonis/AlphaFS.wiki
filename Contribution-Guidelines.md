@@ -82,5 +82,7 @@ The so called *"unit tests"* of AlphaFS are mostly *integration tests* rather th
    * Just writing "WIP" or "temp" or something does makes it more difficult to browse history.
 
 ## For contributors with write access to the repository
-* **AVOID** pushing changes directly to the **master** branch.
-	* Anything that isn't a very minor change should have a pull-request created and be reviewed and merged by another contributor.
+* Follow the [Git Flow branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+    * Never commit anything directly to the **master** branch. Only merging to this branch is allowed.
+* **AVOID** pushing major- or breaking changes directly to the **develop** branch.
+	* Anything that isn't a very minor change should be created on a feature branch and have a pull-request created and be reviewed and merged by another contributor.
