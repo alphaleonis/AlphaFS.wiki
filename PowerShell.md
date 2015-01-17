@@ -47,7 +47,7 @@ A plethora of methods (functions) is available, be sure to explore them all!
     # Call the CreateDirectory() method from the Directory class.
     [Alphaleonis.Win32.Filesystem.Directory]::CreateDirectory('C:\MyFolder')
 
-    # If you prefer a shorter reference, assign the full namespace to a PowerShell variable.
+    # If you prefer a shorter reference, assign the TypeName to a PowerShell variable.
     $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
 
     # And then use the short form.
