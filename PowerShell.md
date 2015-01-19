@@ -7,12 +7,12 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />**Loading AlphaFS.dll**
 
     # Load AlphaFS (Method 1).
-    Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
+    PS C:\> Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
 
     # Load AlphaFS (Method 2).
-    # Returns an System.Reflection.Assembly instance.
-    $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
-    $assembly
+    # Returns a System.Reflection.Assembly instance.
+    C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
+    C:\> $assembly
 
     GAC    Version        Location
     ---    -------        --------
@@ -29,10 +29,10 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
     (AlphaFS) Alphaleonis.Win32.Filesystem.Device
     (AlphaFS) Alphaleonis.Win32.Network.Host
 
-<br />A plethora of methods (functions) is available, be sure to explore them all!
+A plethora of functions (methods) is available, be sure to explore them all.
 
     # Show static methods from Directory class.
-    [Alphaleonis.Win32.Filesystem.Directory] | gm -Static
+    PS C:\> [Alphaleonis.Win32.Filesystem.Directory] | gm -Static
 
     TypeName: Alphaleonis.Win32.Filesystem.Directory
 
@@ -47,28 +47,28 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />**AlphaFS References**
 
     # Call the CreateDirectory() method from the Directory class.
-    [Alphaleonis.Win32.Filesystem.Directory]::CreateDirectory('C:\MyFolder')
+    PS C:\> [Alphaleonis.Win32.Filesystem.Directory]::CreateDirectory('C:\MyFolder')
 
     # If you prefer a shorter reference, assign the TypeName to a PowerShell variable.
-    $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
+    PS C:\> $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
 
     # And then use the short form.
     # Created compressed directory.
-    $AlphaFSDir::CreateDirectory('C:\MyCompressedFolder', $true)
+    PS C:\> $AlphaFSDir::CreateDirectory('C:\MyCompressedFolder', $True)
 
 <br />**Example: Get a FileSystemEntryInfo object of a file**
 
     # Get a FileSystemEntryInfo object of a file.
-    $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
+    C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
     
-    $fsei.GetType()
+    C:\> $fsei.GetType()
 
     IsPublic IsSerial Name                                     BaseType
     -------- -------- ----                                     --------
     True     True     FileSystemEntryInfo                      System.Object
 
     
-    $fsei
+    C:\> $fsei
 
     AlternateFileName :
     Attributes        : Archive
@@ -87,8 +87,8 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />**Example: Get a FileSystemEntryInfo object of a directory**
 
     # Get a FileSystemEntryInfo object of a directory.
-    $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
-    $fsei
+    C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
+    C:\> $fsei
 
     AlternateFileName :
     Attributes        : Directory
@@ -107,16 +107,16 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />**Example: Get a DirectoryInfo object of a directory**
 
     # Get a DirectoryInfo object of a directory.
-    $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
+    C:\> $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
-    $dirInfo.GetType()
+    C:\> $dirInfo.GetType()
 
     IsPublic IsSerial Name                                     BaseType
     -------- -------- ----                                     --------
     True     True     DirectoryInfo                            Alphaleonis.Win32.Filesystem.FileSystemInfo
 
     
-    $dirInfo
+    C:\> $dirInfo
 
     Exists            : True
     Name              : WINDOWS
@@ -137,7 +137,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />**Example: Enumerate files and directories**
 
      # Get all root folders from the Windows folder, starting with an 'a'
-     [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
+     PS C:\> [Alphaleonis.Win32.Filesystem.Directory]::EnumerateDirectories($Env:WinDir, 'a*')
 
      C:\Windows\addins
      C:\Windows\ADFS
@@ -148,25 +148,25 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 
 
      # Get all files and folders from a network share.
-     $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
+     PS C:\> $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
 
 <br />**Example: Copy a directory recursively**
 
      # Set copy options.
-     $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
+     C:\> $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
 
      # Set source and destination directories.
-     $source = 'C:\sourceDir'
-     $destination = 'C:\destinationDir'
+     C:\> $source = 'C:\sourceDir'
+     C:\> $destination = 'C:\destinationDir'
 
      # Copy directory recursively.
-     [Alphaleonis.Win32.Filesystem.Directory]::Copy($source, $destination, $copyOptions)
+     C:\> [Alphaleonis.Win32.Filesystem.Directory]::Copy($source, $destination, $copyOptions)
 
 
 Copy directory recursively using a DirectoryInfo instance:
 
-     $dirInfo.CopyTo($destination)
-     $dirInfo.CopyTo($destination, $copyOptions)
+     PS C:\> $dirInfo.CopyTo($destination)
+     PS C:\> $dirInfo.CopyTo($destination, $copyOptions)
 
 Example Copy() Exception (missing source directory):
 
@@ -180,7 +180,7 @@ Example Copy() Exception (missing source directory):
 <br />**Example: Copy a file**
 
      # Copy file.
-     [Alphaleonis.Win32.Filesystem.File]::Copy('C:\Folder\oldFile.txt', 'D:\Folder\newFile.txt')
+     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Copy('C:\Folder\oldFile.txt', 'D:\Folder\newFile.txt')
 
 <br />**Example: Remove file with a trailing space in the file name**
 
@@ -188,7 +188,28 @@ Example Copy() Exception (missing source directory):
      # .NET does not allow for a file name to end with a space or a dot.
      # Use the [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath parameter to bypass this.
 
-     [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Temp\file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
+     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Temp\file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
+
+<br />**Example: Enumerate shares on local host**
+
+     PS C:\> [Alphaleonis.Win32.Network.Host]::EnumerateShares($Env:COMPUTERNAME, $True)
+
+     CurrentUses        : 0
+     DirectoryInfo      : \\NL-DZ42KX1\ADMIN$
+     NetFullPath        : \\NL-DZ42KX1\ADMIN$
+     MaxUses            : 4294967295
+     NetName            : ADMIN$
+     Password           :
+     Path               : C:\WINDOWS
+     Permissions        : None
+     Remark             : Remote Admin
+     SecurityDescriptor : 0
+     ServerName         : NL-DZ42KX1
+     ShareType          : Special
+     ResourceType       : None
+     ShareLevel         : Info503
+
+     ...
 
 <br />**Example: Operating System information**
 
