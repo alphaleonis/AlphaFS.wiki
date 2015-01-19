@@ -1,4 +1,6 @@
-Make sure that AlphaFS.dll is not blocked (because of archive download).
+<br />**Unblock AlphaFS.dll**
+
+Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />Check: File Properties > Details and click button "Unblock" if shown.
 
 
