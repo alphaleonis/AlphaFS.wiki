@@ -194,7 +194,7 @@ Example Copy() Exception (missing source directory):
 
      PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Temp\file ', [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath)
 
-<br />**Example: Enumerate shares on local host**
+<br />**Example: Enumerate shares from local host**
 
      PS C:\> [Alphaleonis.Win32.Network.Host]::EnumerateShares($Env:COMPUTERNAME, $True)
 
