@@ -150,7 +150,7 @@ A plethora of functions (methods) is available, be sure to explore them all.
      # Get all files and folders from a network share.
      PS C:\> $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
 
-     # For overall better performance, use the EnumerateXxx versions as much as possible
+     # For overall performance improvement, use the EnumerateXxx versions as much as possible
      # and avoid using Directory.GetFileSystemEntries/GetDirectories/GetFiles functions.
      # When you are working with many files and/or directories, EnumerateXxx can be more efficient.
 
