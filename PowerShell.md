@@ -199,8 +199,8 @@ Example Copy() Exception (missing source directory):
      PS C:\> [Alphaleonis.Win32.Network.Host]::EnumerateShares($Env:COMPUTERNAME, $True)
 
      CurrentUses        : 0
-     DirectoryInfo      : \\NL-DZ42KX1\ADMIN$
-     NetFullPath        : \\NL-DZ42KX1\ADMIN$
+     DirectoryInfo      : \\SERVER001\ADMIN$
+     NetFullPath        : \\SERVER001\ADMIN$
      MaxUses            : 4294967295
      NetName            : ADMIN$
      Password           :
@@ -208,7 +208,7 @@ Example Copy() Exception (missing source directory):
      Permissions        : None
      Remark             : Remote Admin
      SecurityDescriptor : 0
-     ServerName         : NL-DZ42KX1
+     ServerName         : SERVER001
      ShareType          : Special
      ResourceType       : None
      ShareLevel         : Info503
