@@ -19,17 +19,17 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
     False  v4.0.30319     C:\AlphaFS\AlphaFS.dll
 
 <br />**AlphaFS Class**
-<p>
-Some AlphaFS classes to use in PowerShell:
-<br />Alphaleonis.Win32.Filesystem.Directory
-<br />Alphaleonis.Win32.Filesystem.DirectoryInfo
-<br />Alphaleonis.Win32.Filesystem.File
-<br />Alphaleonis.Win32.Filesystem.FileInfo
-<br />Alphaleonis.Win32.Filesystem.Path
-<br />Alphaleonis.Win32.Filesystem.Device
-<br />Alphaleonis.Win32.Network.Host
-</p>
-A plethora of methods (functions) is available, be sure to explore them all!
+<br />Some AlphaFS classes to use in PowerShell:
+
+    (.NET) Alphaleonis.Win32.Filesystem.Directory
+    (.NET) Alphaleonis.Win32.Filesystem.DirectoryInfo
+    (.NET) Alphaleonis.Win32.Filesystem.File
+    (.NET) Alphaleonis.Win32.Filesystem.FileInfo
+    (.NET) Alphaleonis.Win32.Filesystem.Path
+    (AlphaFS) Alphaleonis.Win32.Filesystem.Device
+    (AlphaFS) Alphaleonis.Win32.Network.Host
+
+<br />A plethora of methods (functions) is available, be sure to explore them all!
 
     # Show static methods from Directory class.
     [Alphaleonis.Win32.Filesystem.Directory] | gm -Static
