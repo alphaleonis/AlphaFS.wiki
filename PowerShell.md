@@ -11,8 +11,8 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 
     # Load AlphaFS (Method 2).
     # Returns a System.Reflection.Assembly instance.
-    C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
-    C:\> $assembly
+    PS C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
+    PS C:\> $assembly
 
     GAC    Version        Location
     ---    -------        --------
@@ -59,16 +59,16 @@ A plethora of functions (methods) is available, be sure to explore them all.
 <br />**Example: Get a FileSystemEntryInfo object of a file**
 
     # Get a FileSystemEntryInfo object of a file.
-    C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
+    PS C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
     
-    C:\> $fsei.GetType()
+    PS C:\> $fsei.GetType()
 
     IsPublic IsSerial Name                                     BaseType
     -------- -------- ----                                     --------
     True     True     FileSystemEntryInfo                      System.Object
 
     
-    C:\> $fsei
+    PS C:\> $fsei
 
     AlternateFileName :
     Attributes        : Archive
@@ -87,8 +87,8 @@ A plethora of functions (methods) is available, be sure to explore them all.
 <br />**Example: Get a FileSystemEntryInfo object of a directory**
 
     # Get a FileSystemEntryInfo object of a directory.
-    C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
-    C:\> $fsei
+    PS C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
+    PS C:\> $fsei
 
     AlternateFileName :
     Attributes        : Directory
@@ -107,16 +107,16 @@ A plethora of functions (methods) is available, be sure to explore them all.
 <br />**Example: Get a DirectoryInfo object of a directory**
 
     # Get a DirectoryInfo object of a directory.
-    C:\> $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
+    PS C:\> $dirInfo = New-Object -TypeName Alphaleonis.Win32.Filesystem.DirectoryInfo($Env:WinDir)
     
-    C:\> $dirInfo.GetType()
+    PS C:\> $dirInfo.GetType()
 
     IsPublic IsSerial Name                                     BaseType
     -------- -------- ----                                     --------
     True     True     DirectoryInfo                            Alphaleonis.Win32.Filesystem.FileSystemInfo
 
     
-    C:\> $dirInfo
+    PS C:\> $dirInfo
 
     Exists            : True
     Name              : WINDOWS
@@ -153,14 +153,14 @@ A plethora of functions (methods) is available, be sure to explore them all.
 <br />**Example: Copy a directory recursively**
 
      # Set copy options.
-     C:\> $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
+     PS C:\> $copyOptions = [Alphaleonis.Win32.Filesystem.CopyOptions]::FailIfExists
 
      # Set source and destination directories.
-     C:\> $source = 'C:\sourceDir'
-     C:\> $destination = 'C:\destinationDir'
+     PS C:\> $source = 'C:\sourceDir'
+     PS C:\> $destination = 'C:\destinationDir'
 
      # Copy directory recursively.
-     C:\> [Alphaleonis.Win32.Filesystem.Directory]::Copy($source, $destination, $copyOptions)
+     PS C:\> [Alphaleonis.Win32.Filesystem.Directory]::Copy($source, $destination, $copyOptions)
 
 
 Copy directory recursively using a DirectoryInfo instance:
