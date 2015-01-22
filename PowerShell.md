@@ -53,7 +53,7 @@ A plethora of functions (methods) is available, be sure to explore them all.
     PS C:\> $AlphaFSDir = [Alphaleonis.Win32.Filesystem.Directory]
 
     # And then use the short form.
-    # Created compressed directory.
+    # Create a compressed directory.
     PS C:\> $AlphaFSDir::CreateDirectory('C:\MyCompressedFolder', $True)
 
 <br />**Example: Get a FileSystemEntryInfo object of a file**
