@@ -150,9 +150,10 @@ A plethora of functions (methods) is available, be sure to explore them all.
      # Get all files and folders from a network share.
      PS C:\> $AlphaFSDir::EnumerateFileSystemEntries('\\server\share', '*', [System.IO.SearchOption]::AllDirectories)
 
-     # For overall performance improvement, use the EnumerateXxx versions as much as possible
-     # and avoid using Directory.GetFileSystemEntries/GetDirectories/GetFiles functions.
-     # When you are working with many files and/or directories, EnumerateXxx can be more efficient.
+For overall performance improvement, use the ```Directory.EnumerateXxx()``` versions as much as possible
+and avoid using ```Directory.GetFileSystemEntries/GetDirectories/GetFiles``` functions.
+When you are working with many files and/or directories, the ```Directory.EnumerateXxx()``` methods
+can be more efficient.
 
 <br />**Example: Copy a directory recursively**
 
@@ -241,3 +242,62 @@ Example Copy() Exception (missing source directory):
 
      PS C:\> [Alphaleonis.Win32.OperatingSystem]::IsAtLeast([Alphaleonis.Win32.OperatingSystem+EnumOsName]::WindowsServer2003)
      True
+
+<br />**Example: DriveInfo**
+
+    # System.IO DriveInfo()
+    PS C:\> [System.IO.DriveInfo]('C')
+
+    Name               : C:\
+    DriveType          : Fixed
+    DriveFormat        : NTFS
+    IsReady            : True
+    AvailableFreeSpace : 681759399936
+    TotalFreeSpace     : 681759399936
+    TotalSize          : 749786361856
+    RootDirectory      : C:\
+    VolumeLabel        : Windows8
+
+
+    # AlphaFS DriveInfo()
+    PS C:\> $driveInfo = [Alphaleonis.Win32.Filesystem.DriveInfo]('C:')
+    PS C:\> $driveInfo
+
+    AvailableFreeSpace    : 681691701248
+    DriveFormat           : NTFS
+    DriveType             : Fixed
+    IsReady               : True
+    Name                  : C:\
+    RootDirectory         : C:\
+    TotalFreeSpace        : 681691701248
+    TotalSize             : 749786361856
+    VolumeLabel           : Windows8
+    DiskSpaceInfo         : C:\
+    DosDeviceName         : \Device\HarddiskVolume1
+    IsDosDeviceSubstitute : False
+    IsUnc                 : False
+    IsVolume              : True
+    VolumeInfo            : \\?\Volume{13207682-a5e5-11e4-8ba4-806e6f6e6963}\
+
+    PS C:\> $driveInfo.DiskSpaceInfo
+
+    AvailableFreeSpacePercent  : 90.93%
+    AvailableFreeSpaceUnitSize : 634.94 GB
+    ClusterSize                : 4096
+    DriveName                  : C:\
+    TotalSizeUnitSize          : 698.29 GB
+    UsedSpacePercent           : 9.07%
+    UsedSpaceUnitSize          : 63.36 GB
+    FreeBytesAvailable         : 681759399936
+    TotalNumberOfBytes         : 749786361856
+    TotalNumberOfFreeBytes     : 681759399936
+    BytesPerSector             : 512
+    NumberOfFreeClusters       : 166445166
+    SectorsPerCluster          : 8
+    TotalNumberOfClusters      : 183053311
+
+
+    # Get the next available free drive letter (the example returns "E").
+    PS C:\> $letter = [Alphaleonis.Win32.Filesystem.DriveInfo]::GetFreeDriveLetter()
+    PS C:\> $letter
+    E
