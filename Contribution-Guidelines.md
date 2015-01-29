@@ -11,14 +11,14 @@ AlphaFS is a library that replicates the well-known interfaces and style of clas
 * **√ DO** choose easily readable identifier names.
 * **√ DO** favor readability over brevity.
    * The property name `CanScrollHorizontally` is better than `ScrollableX` (an obscure reference to the X-axis).
-* **X DO NOT** use underscores, hyphens, or any other nonalphanumeric characters in *public* types or members.
-* X DO NOT use abbreviations or contractions as part of identifier names
-	* For example, use `GetWindow` rather than `GetWin`.
 * **√ DO** use PascalCasing for all public member, type, and namespace names consisting of multiple words.
 * **√ DO** use camelCasing for parameter names.
 * **√ DO** use camelCasing with an `m_` prefix for private or protected field names.
 	 * For example `m_currentContext`.
 * **√ DO** use camelCasing with an `s_` prefix for private or protected static field names.
+* **X DO NOT** use underscores, hyphens, or any other nonalphanumeric characters in *public* types or members.
+* **X DO NOT** use abbreviations or contractions as part of identifier names
+	* For example, use `GetWindow` rather than `GetWin`.
 
 ### Names of Classes, Structs and Interfaces
 * **√ DO** follow these [Microsoft Guidelines](http://msdn.microsoft.com/en-us/library/ms229040%28v=vs.110%29.aspx), except for the following. 
@@ -71,6 +71,7 @@ The so called *"unit tests"* of AlphaFS are mostly *integration tests* rather th
 	* `WriteAllText_ExistingFileWithOverwriteSetToTrue_OverwritesTheExistingFile`
 * **AVOID** testing multiple functions in the same test method.
 	* It is often required to use multiple methods, but the assertions should generally deal with a single method.
+* **√ DO** ensure that testing is performed with both local and UNC paths.
 * **√ DO** ensure that all tests run successfully before pushing any changes or creating a pull-request.
 
 # Working with AlphaFS on GitHub
