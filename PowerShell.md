@@ -4,7 +4,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />Check: File Properties > Details and click button "Unblock" if shown.
 
 
-<br />**Import Module**
+<br />**PowerShell: Import Module**
 
     # Load AlphaFS (Method 1).
     PS C:\> Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
