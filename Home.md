@@ -2,7 +2,7 @@
 Documentation and more information can be found at the [website](http://alphafs.alphaleonis.com) (http://alphafs.alphaleonis.com)
 
 ### Output of Path class methods.
-[[Path.GetPathRoot()|PathClassMethods]].
+[[Path.GetPathRoot()|PathClassMethods]]
 
 ### PowerShell Usage
 
