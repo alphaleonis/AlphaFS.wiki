@@ -1,4 +1,4 @@
-**Path.GetPathRoot()**
+**Output**
 
     #001	Input Path: [.]
         System.IO : []
