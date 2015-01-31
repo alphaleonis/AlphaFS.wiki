@@ -6,13 +6,11 @@ AlphaFS should of course match with `System.IO` as much as possible, although in
 
 For example: `System.IO.Path.GetPathRoot()`
 
-
     Input Path: [\\SERVER001\Share]
     System.IO : [\\SERVER001\Share]
     AlphaFS   : [\\SERVER001\Share]
 
-
-
+    // Use UNC long path notation.
     Input Path: [\\?\UNC\SERVER001\Share]
     System.IO : [\\?\UNC]
     AlphaFS   : [\\?\UNC\SERVER001\Share]
