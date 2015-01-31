@@ -1,7 +1,7 @@
 ## Documentation
 Documentation and more information can be found at the [website](http://alphafs.alphaleonis.com) (http://alphafs.alphaleonis.com)
 
-### Path Conversion/Retrieval Output
+### Path Retrieval Output
 View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
 
 ### PowerShell Usage
