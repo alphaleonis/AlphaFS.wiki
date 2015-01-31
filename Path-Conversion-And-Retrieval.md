@@ -11,7 +11,7 @@ For example: `System.IO.Path.GetPathRoot()`
     System.IO : [\\SERVER001\Share]
     AlphaFS   : [\\SERVER001\Share]
 
-    // Use UNC long path notation.
+    # Use UNC long path notation.
     Input Path: [\\?\UNC\SERVER001\Share]
     System.IO : [\\?\UNC]
     AlphaFS   : [\\?\UNC\SERVER001\Share]
