@@ -25,7 +25,7 @@
             AlphaFS   : [\]
 
     #007	Input Path: [\\?\GLOBALROOT\device\harddisk0\partition1\]
-        Caught [System.IO] System.ArgumentException: [Paths that begin with \\?\GlobalRoot are internal to the kernel and should not be opened by managed applications.]
+            Caught [System.IO] System.ArgumentException: [Paths that begin with \\?\GlobalRoot are internal to the kernel and should not be opened by managed applications.]
             System.IO : [null]
             AlphaFS   : [\\?\GLOBALROOT]
 
