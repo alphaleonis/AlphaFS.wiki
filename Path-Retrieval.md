@@ -1,8 +1,8 @@
 In the AlphaFS unit tests, path results are compared against
 `System.IO` to ensure the highest compatibility with .NET.
 
-AlphaFS should of course match with `System.IO` as much as possible,
-although in some cases it will not. This is due to `System.IO` not being able
+AlphaFS should of course match with .NET as much as possible,
+although in some cases it will not. This is due to .NET not being able
 to handle the *long path format* in a consistent way.
 
 For example: `System.IO.Path.GetPathRoot()`
