@@ -1,4 +1,4 @@
-In the AlphaFS unit tests, path conversion/retrieval results are always
+In the AlphaFS unit tests, path results are always
 compared to `System.IO` to ensure the highest compatibility with .NET.
 
 AlphaFS should of course match with `System.IO` as much as possible,
