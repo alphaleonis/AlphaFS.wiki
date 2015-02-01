@@ -1,4 +1,4 @@
-**Comparison AlphaFS vs `System.IO`**
+**Comparison AlphaFS vs System.IO**
 
     #001	Input Path: [.]
             System.IO : [C:\]
