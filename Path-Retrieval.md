@@ -1,7 +1,7 @@
 When applicable, the path result of AlphaFS unit tests are compared against
 `System.IO` to ensure the highest compatibility with .NET.
 
-AlphaFS should of course match with .NET as much as possible,
+Of course, AlphaFS should match with .NET as much as possible,
 although in some cases it will not. This is due to .NET not being able
 to handle the *long path format* in a consistent way.
 
