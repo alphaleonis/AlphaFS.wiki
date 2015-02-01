@@ -16,7 +16,8 @@ For example: `System.IO.Path.GetPathRoot()`
     System.IO : [\\?\UNC]
     AlphaFS   : [\\?\UNC\SERVER001\Share]
 
-Or other methods that can not handle the long path format prefix:
+Or other methods that can not handle the long path format prefix.
+For example: `Directory.GetDirectoryRoot()`:
 
     Input Path: [\\?\C:\]
     Caught [System.IO] System.ArgumentException: [Illegal characters in path.]
