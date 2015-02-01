@@ -23,6 +23,11 @@ Or other methods that can not handle the long path format prefix:
     System.IO : [null]
     AlphaFS   : [C:\]
 
+    Input Path: [\\?\UNC\SERVER001\Share\d]
+    Caught [System.IO] System.ArgumentException: [Illegal characters in path.]
+    System.IO : [null]
+    AlphaFS   : [\\SERVER001\Share]
+
 <br />[[Directory.GetDirectoryRoot()|Path Retrieval - Directory.GetDirectoryRoot()]]
 
 [[Path.GetFullPath()|Path Retrieval - Path.GetFullPath()]]
