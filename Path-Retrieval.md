@@ -16,5 +16,6 @@ For example: `System.IO.Path.GetPathRoot()`
     System.IO : [\\?\UNC]
     AlphaFS   : [\\?\UNC\SERVER001\Share]
 
+<br/ >[[Directory.GetDirectoryRoot()|Directory.GetDirectoryRoot()]]
 <br/ >[[Path.GetFullPath()|Path.GetFullPath()]]
 <br/ >[[Path.GetPathRoot()|Path.GetPathRoot()]]
