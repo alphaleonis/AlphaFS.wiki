@@ -17,6 +17,7 @@ For example: `System.IO.Path.GetPathRoot()`
     AlphaFS   : [\\?\UNC\SERVER001\Share]
 
 Or other methods that can not handle the long path format prefix.
+
 For example: `Directory.GetDirectoryRoot()`:
 
     Input Path: [\\?\C:\]
