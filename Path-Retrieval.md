@@ -23,7 +23,7 @@ Or `Directory.GetDirectoryRoot()` failing on the long path format prefix:
     System.IO : [null]
     AlphaFS   : [C:\]
 
-<br />[[Directory.GetDirectoryRoot()|Directory.GetDirectoryRoot()]]
+<br />[[Directory.GetDirectoryRoot()|Path Retrieval - Directory.GetDirectoryRoot()]]
 
-[[Path.GetFullPath()|Path.GetFullPath()]]
-<br/ >[[Path.GetPathRoot()|Path.GetPathRoot()]]
+[[Path.GetFullPath()|Path Retrieval - Path.GetFullPath()]]
+<br/ >[[Path.GetPathRoot()|Path Retrieval - Path.GetPathRoot()]]
