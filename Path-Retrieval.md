@@ -31,7 +31,9 @@ For example: `Directory.GetDirectoryRoot()`
     System.IO : [null]
     AlphaFS   : [\\SERVER001\Share]
 
-<br />[[Directory.GetDirectoryRoot()|Path Retrieval - Directory.GetDirectoryRoot()]]
+These are the methods where AlphaFS will return different results compared to .NET:
+
+[[Directory.GetDirectoryRoot()|Path Retrieval - Directory.GetDirectoryRoot()]]
 
 [[Path.GetFullPath()|Path Retrieval - Path.GetFullPath()]]
 <br/ >[[Path.GetPathRoot()|Path Retrieval - Path.GetPathRoot()]]
