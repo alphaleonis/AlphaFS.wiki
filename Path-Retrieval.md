@@ -16,6 +16,12 @@ For example: `System.IO.Path.GetPathRoot()`
     System.IO : [\\?\UNC]
     AlphaFS   : [\\?\UNC\SERVER001\Share]
 
+Failing on the *long path format* prefix
+
+    Input Path: [\\?\C:\]
+    Caught [System.IO] System.ArgumentException: [Illegal characters in path.]
+    System.IO : [null]
+    AlphaFS   : [C:\]
 
 <br />[[Directory.GetDirectoryRoot()|Directory.GetDirectoryRoot()]]
 
