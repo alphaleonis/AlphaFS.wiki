@@ -25,6 +25,7 @@ For example: `Directory.GetDirectoryRoot()`
     System.IO : [null]
     AlphaFS   : [C:\]
 
+    # Use UNC long path format.
     Input Path: [\\?\UNC\SERVER001\Share\d]
     Caught [System.IO] System.ArgumentException: [Illegal characters in path.]
     System.IO : [null]
