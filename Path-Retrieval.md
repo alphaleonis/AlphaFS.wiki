@@ -29,7 +29,7 @@ For example: `Directory.GetDirectoryRoot()`
     System.IO : [null]
     AlphaFS   : [\\SERVER001\Share]
 
-These are methods where AlphaFS will return different results compared to .NET:
+Below are methods where AlphaFS will return different results compared to .NET:
 
 [[Directory.GetDirectoryRoot()|Path Retrieval - Directory.GetDirectoryRoot()]]
 
