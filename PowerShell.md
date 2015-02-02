@@ -72,7 +72,8 @@ A plethora of functions (methods) is available, be sure to explore them all.
 
     AlternateFileName :
     Attributes        : Archive
-    Created           : 2-12-2014 18:33:10
+    CreationTime      :	8-22-2014 15:36:15
+    CreationTimeUtc   : 8-22-2014 13:36:15
     FileName          : notepad.exe
     FileSize          : 221184
     FullPath          : C:\WINDOWS\notepad.exe
@@ -80,7 +81,10 @@ A plethora of functions (methods) is available, be sure to explore them all.
     IsMountPoint      : False
     IsReparsePoint    : False
     IsSymbolicLink    : False
-    LastAccessed      : 2-12-2014 18:33:10
+    LastAccessTime    : 2-2-2015 15:18:34
+    LastAccessTimeUtc : 2-2-2015 14:18:34
+    LastWriteTime     : 2-2-2015 15:18:34
+    LastWriteTimeUtc  : 2-2-2015 14:18:34
     LastModified      : 29-10-2014 03:16:10
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
 
@@ -92,7 +96,8 @@ A plethora of functions (methods) is available, be sure to explore them all.
 
     AlternateFileName :
     Attributes        : Directory
-    Created           : 22-8-2013 15:36:15
+    CreationTime      :	8-22-2014 15:36:15
+    CreationTimeUtc   : 8-22-2014 13:36:15
     FileName          : Windows
     FileSize          : 0
     FullPath          : C:\WINDOWS
@@ -100,8 +105,10 @@ A plethora of functions (methods) is available, be sure to explore them all.
     IsMountPoint      : False
     IsReparsePoint    : False
     IsSymbolicLink    : False
-    LastAccessed      : 28-12-2014 00:54:51
-    LastModified      : 28-12-2014 00:54:51
+    LastAccessTime    : 2-2-2015 15:18:34
+    LastAccessTimeUtc : 2-2-2015 14:18:34
+    LastWriteTime     : 2-2-2015 15:18:34
+    LastWriteTimeUtc  : 2-2-2015 14:18:34
     LongFullPath      : \\?\C:\WINDOWS
 
 <br />**Example: Get a DirectoryInfo object of a directory**
