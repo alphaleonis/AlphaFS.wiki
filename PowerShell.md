@@ -72,8 +72,8 @@ A plethora of functions (methods) is available, be sure to explore them all.
 
     AlternateFileName :
     Attributes        : Archive
-    CreationTime      :	8-22-2014 15:36:15
-    CreationTimeUtc   : 8-22-2014 13:36:15
+    CreationTime      : 1/27/2015 2:23:20 PM
+    CreationTimeUtc   : 1/27/2015 1:23:20 PM
     FileName          : notepad.exe
     FileSize          : 221184
     FullPath          : C:\WINDOWS\notepad.exe
@@ -81,13 +81,13 @@ A plethora of functions (methods) is available, be sure to explore them all.
     IsMountPoint      : False
     IsReparsePoint    : False
     IsSymbolicLink    : False
-    LastAccessTime    : 2-2-2015 15:18:34
-    LastAccessTimeUtc : 2-2-2015 14:18:34
-    LastWriteTime     : 2-2-2015 15:18:34
-    LastWriteTimeUtc  : 2-2-2015 14:18:34
-    LastModified      : 29-10-2014 03:16:10
+    LastAccessTime    : 1/27/2015 2:23:20 PM
+    LastAccessTimeUtc : 1/27/2015 1:23:20 PM
+    LastWriteTime     : 10/29/2014 3:16:10 AM
+    LastWriteTimeUtc  : 10/29/2014 2:16:10 AM
     LongFullPath      : \\?\C:\WINDOWS\notepad.exe
-
+    ReparsePointTag   : None
+   
 <br />**Example: Get a FileSystemEntryInfo object of a directory**
 
     # Get a FileSystemEntryInfo object of a directory.
@@ -96,8 +96,8 @@ A plethora of functions (methods) is available, be sure to explore them all.
 
     AlternateFileName :
     Attributes        : Directory
-    CreationTime      :	8-22-2014 15:36:15
-    CreationTimeUtc   : 8-22-2014 13:36:15
+    CreationTime      : 8/22/2013 3:36:15 PM
+    CreationTimeUtc   : 8/22/2013 1:36:15 PM
     FileName          : Windows
     FileSize          : 0
     FullPath          : C:\WINDOWS
@@ -105,11 +105,12 @@ A plethora of functions (methods) is available, be sure to explore them all.
     IsMountPoint      : False
     IsReparsePoint    : False
     IsSymbolicLink    : False
-    LastAccessTime    : 2-2-2015 15:18:34
-    LastAccessTimeUtc : 2-2-2015 14:18:34
-    LastWriteTime     : 2-2-2015 15:18:34
-    LastWriteTimeUtc  : 2-2-2015 14:18:34
+    LastAccessTime    : 2/2/2015 3:18:34 PM
+    LastAccessTimeUtc : 2/2/2015 2:18:34 PM
+    LastWriteTime     : 2/2/2015 3:18:34 PM
+    LastWriteTimeUtc  : 2/2/2015 2:18:34 PM
     LongFullPath      : \\?\C:\WINDOWS
+    ReparsePointTag   : None
 
 <br />**Example: Get a DirectoryInfo object of a directory**
 
