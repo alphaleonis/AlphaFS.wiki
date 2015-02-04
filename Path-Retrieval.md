@@ -1,4 +1,4 @@
-When applicable, the path result of AlphaFS unit tests are compared against
+When applicable, the path result of AlphaFS *integration tests* are compared against
 `System.IO` to ensure the highest compatibility with .NET.
 
 Of course, AlphaFS should match with .NET as much as possible,
