@@ -4,7 +4,7 @@ Documentation and more information can be found at the [website](http://alphafs.
 ### Path Retrieval
 View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
 
-### PowerShell Usage
+### PowerShell
 Some examples of [[how to use AlphaFS from PowerShell|PowerShell]].
 
 ## Contributing
