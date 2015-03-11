@@ -309,3 +309,20 @@ Example Copy() Exception (missing source directory):
     PS C:\> $letter = [Alphaleonis.Win32.Filesystem.DriveInfo]::GetFreeDriveLetter()
     PS C:\> $letter
     E
+
+<br />**Example: Browse folders using PrivilegeEnabler**
+
+    # Use the "Backup" privilege to browse folder: C:\Windows\CSC
+    $privilegeEnabler = $Null
+
+    Try {
+        $privilege = [Alphaleonis.Win32.Security.Privilege]::Backup
+        $privilegeEnabler = New-Object Alphaleonis.Win32.Security.PrivilegeEnabler($privilege)
+
+        Dir -Recurse C:\Windows\CSC
+    }
+    Finally {
+        If ($Null -ne $privilegeEnabler) {
+            $privilegeEnabler.Dispose()
+        }
+    }
