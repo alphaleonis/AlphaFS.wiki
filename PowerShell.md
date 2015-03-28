@@ -32,7 +32,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 A plethora of functions (methods) is available, be sure to explore them all.
 
     # Show static methods from Directory class.
-    PS C:\> [Alphaleonis.Win32.Filesystem.Directory] | gm -Static
+    PS C:\> [Alphaleonis.Win32.Filesystem.Directory] | gm -Static -MemberType Method
 
     TypeName: Alphaleonis.Win32.Filesystem.Directory
 
