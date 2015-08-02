@@ -78,8 +78,13 @@ A plethora of functions (methods) is available, check the documentation at the
     FileName          : notepad.exe
     FileSize          : 221184
     FullPath          : C:\WINDOWS\notepad.exe
+    IsCompressed      : False
     IsDirectory       : False
+    IsEncrypted       : False
+    IsHidden          : False
     IsMountPoint      : False
+    IsOffline         : False
+    IsReadOnly        : False
     IsReparsePoint    : False
     IsSymbolicLink    : False
     LastAccessTime    : 1/27/2015 2:23:20 PM
