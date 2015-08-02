@@ -1,11 +1,11 @@
 ## Documentation
 Documentation and more information can be found at the [website:](http://alphafs.alphaleonis.com) **http://alphafs.alphaleonis.com**
 
-### Path Retrieval
-View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
-
 ### Methods Without Long Path Support
 A list of AlphaFS methods that [[do not support long paths.|Functions-without-long-path-support.]].
+
+### Path Retrieval
+View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
 
 ### PowerShell
 Some examples of [[how to use AlphaFS from PowerShell|PowerShell]].
