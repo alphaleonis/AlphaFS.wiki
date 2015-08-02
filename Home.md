@@ -8,7 +8,7 @@ A list of AlphaFS methods [[without long path support|Functions-without-long-pat
 View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
 
 ### PowerShell
-Some examples of [[how to use AlphaFS from PowerShell|PowerShell]].
+Some examples of how to [[use AlphaFS from PowerShell|PowerShell]].
 
 ## Contributing
 For the developers of AlphaFS itself there are some [[Contribution Guidelines]] to follow.
