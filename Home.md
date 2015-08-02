@@ -2,7 +2,7 @@
 Documentation and more information can be found at the [website:](http://alphafs.alphaleonis.com) **http://alphafs.alphaleonis.com**
 
 ### Methods Without Long Path Support
-A list of AlphaFS methods that [[without long path support.|Functions-without-long-path-support.]]
+A list of AlphaFS methods [[without long path support|Functions-without-long-path-support.]].
 
 ### Path Retrieval
 View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
