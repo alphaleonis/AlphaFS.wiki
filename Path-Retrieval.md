@@ -16,7 +16,7 @@ For example: `System.IO.Path.GetPathRoot()`
     System.IO : [\\?\UNC]
     AlphaFS   : [\\?\UNC\SERVER001\Share]
 
-For example: `Directory.GetDirectoryRoot()`
+For example: `System.IO.Directory.GetDirectoryRoot()`
 
     Input Path: [\\?\C:\]
     Caught [System.IO] System.ArgumentException: [Illegal characters in path.]
