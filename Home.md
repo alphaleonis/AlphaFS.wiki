@@ -4,7 +4,7 @@ Documentation and more information can be found at the [website:](http://alphafs
 ### Path Retrieval
 View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
 
-### WIN32 API Functions Without Long Path Support
+### Methods Without Long Path Support
 A list of AlphaFS methods that [[do not support long paths.|Functions-without-long-path-support.]].
 
 ### PowerShell
