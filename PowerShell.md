@@ -29,8 +29,8 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
     (AlphaFS) Alphaleonis.Win32.Filesystem.Device
     (AlphaFS) Alphaleonis.Win32.Network.Host
 
-A plethora of functions (methods) is available, be sure to explore them all
-at the [website:](http://alphafs.alphaleonis.com) **http://alphafs.alphaleonis.com**
+A plethora of functions (methods) is available, check the documentation at the
+[website:](http://alphafs.alphaleonis.com) **http://alphafs.alphaleonis.com**
 
     # Show static methods from Directory class.
     PS C:\> [Alphaleonis.Win32.Filesystem.Directory] | gm -Static -MemberType Method
