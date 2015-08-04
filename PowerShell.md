@@ -333,7 +333,7 @@ Example Copy() Exception (missing source directory):
         }
     }
 
-<br />**Example: Get aggregated properties, include size, of a folder**
+<br />**Example: Get aggregated properties, including size, of a folder**
 
      # Set directory enumeration options.
      PS C:\> $dirEnumOptions = [Alphaleonis.Win32.Filesystem.DirectoryEnumerationOptions]::Recursive -bor
@@ -342,7 +342,7 @@ Example Copy() Exception (missing source directory):
 
      PS C:\> $pathFormat = [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath
 
-     # Get aggregated properties, include size, of a folder.
+     # Get aggregated properties, including size, of a folder.
      PS C:\> $properties = [Alphaleonis.Win32.Filesystem.Directory]::GetProperties('C:\', $dirEnumOptions, $pathFormat)
 
      PS C:\> $properties.Size
