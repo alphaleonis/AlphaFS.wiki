@@ -332,3 +332,43 @@ Example Copy() Exception (missing source directory):
             $privilegeEnabler.Dispose()
         }
     }
+
+<br />**Example: Get aggregated properties, include size, of a folder**
+
+     # Set directory enumeration options.
+     PS C:\> $dirEnumOptions = [Alphaleonis.Win32.Filesystem.DirectoryEnumerationOptions]::Recursive -bor
+                               [Alphaleonis.Win32.Filesystem.DirectoryEnumerationOptions]::SkipReparsePoints -bor
+                               [Alphaleonis.Win32.Filesystem.DirectoryEnumerationOptions]::ContinueOnException
+
+     PS C:\> $pathFormat = [Alphaleonis.Win32.Filesystem.PathFormat]::FullPath
+
+     # Get aggregated properties, include size, of a folder.
+     PS C:\> $properties = [Alphaleonis.Win32.Filesystem.Directory]::GetProperties('C:\', $dirEnumOptions, $pathFormat)
+
+     PS C:\> $properties.Size
+     188647966064
+
+     # Show all aggregated properties for the folder.
+     PS C:\> $properties | Format-Table -AutoSize
+
+     Key                      Value
+     ---                      -----
+     Archive                 304390
+     Compressed                3364
+     Device                       0
+     Directory                65178
+     Encrypted                   10
+     Hidden                    3960
+     IntegrityStream              0
+     Normal                   20954
+     NoScrubData                  0
+     NotContentIndexed         5555
+     Offline                      0
+     ReadOnly                  8278
+     ReparsePoint                 0
+     SparseFile                   1
+     System                    2493
+     Temporary                    6
+     File                    325431
+     Total                   390609
+     Size              188647966064
