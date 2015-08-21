@@ -12,4 +12,4 @@ Some examples of how to [[use AlphaFS from PowerShell|PowerShell]].
 
 ## Contributing
 For the developers of AlphaFS itself there are some [[Contribution Guidelines]] to follow.
-
+<br />For the users of AlphaFS, share your experience here: [#143](https://github.com/alphaleonis/AlphaFS/issues/143)
