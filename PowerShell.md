@@ -324,6 +324,7 @@ Example Copy() Exception (missing source directory):
 <br />**Example: Browse folders using PrivilegeEnabler**
 
     # Use the "Backup" privilege to browse folder: C:\Windows\CSC
+    # Browsing without the PrivilegeEnabler results in ACCESS DENIED.
     $privilegeEnabler = $Null
 
     Try {
