@@ -79,9 +79,9 @@ website: [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
     FileSize          : 221184
     FullPath          : C:\WINDOWS\notepad.exe
     IsCompressed      : False
+    IsHidden          : False
     IsDirectory       : False
     IsEncrypted       : False
-    IsHidden          : False
     IsMountPoint      : False
     IsOffline         : False
     IsReadOnly        : False
@@ -107,8 +107,13 @@ website: [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
     FileName          : Windows
     FileSize          : 0
     FullPath          : C:\WINDOWS
+    IsCompressed      : False
+    IsHidden          : False
     IsDirectory       : True
+    IsEncrypted       : False
     IsMountPoint      : False
+    IsOffline         : False
+    IsReadOnly        : False
     IsReparsePoint    : False
     IsSymbolicLink    : False
     LastAccessTime    : 2/2/2015 3:18:34 PM
