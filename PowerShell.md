@@ -57,6 +57,15 @@ website: [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
     # Create a compressed directory.
     PS C:\> $AlphaFSDir::CreateDirectory('C:\MyCompressedFolder', $True)
 
+<br />**Example: Emulate Get-ChildItem to overcome "Path Too Long"**
+
+    # How people learn about "Path Too Long".
+    PS C:\> Get-ChildItem -Recurse -Path $folderPath
+
+    # How salvation is offered.
+    PS C:\> [Alphaleonis.Win32.Filesystem.Directory]::EnumerateFileSystemEntries($folderPath, '*', [System.IO.SearchOption]::AllDirectories)
+
+
 <br />**Example: Get a FileSystemEntryInfo object of a file**
 
     # Get a FileSystemEntryInfo object of a file.
