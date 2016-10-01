@@ -52,3 +52,12 @@ Second, we supply the long path variable to the AlphaFS method:
 
 And that's it! AlphaFS sees the `LongFullPath` parameter and automatically skips full path resolving and
 path validation checks. Note that these have already been applied when using the `[Alphaleonis.Win32.Filesystem.Path]::GetLongPath()` method.
+
+
+<br />**Prefer Directory.EnumerateXxx() methods instead of Directory.GetXxx() methods**
+
+The `EnumerateDirectories()` and `GetDirectories()` methods differ as follows: When you use `EnumerateDirectories()`, you can start enumerating the collection of names
+before the whole collection is returned; when you use `GetDirectories()`, you must wait for the whole array of names to be returned before you can access the array.
+
+So, the big real-life difference: GetXxx() methods will fill up your memory with the entire array!
+Therefore, when you are working with many files and directories, `EnumerateDirectories()` can be more efficient.
