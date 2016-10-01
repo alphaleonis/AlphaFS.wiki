@@ -51,5 +51,4 @@ Second, we supply the long path variable to the AlphaFS method:
     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete($longPath, $True, [Alphaleonis.Win32.Filesystem.PathFormat]::LongFullPath)
 
 And that's it! AlphaFS sees the `LongFullPath` parameter and automatically skips full path resolving and
-path validation checks.
-<br />Note that these have already been applied when using the `[Alphaleonis.Win32.Filesystem.Path]::GetLongPath()` method.
+path validation checks. Note that these have already been applied when using the `[Alphaleonis.Win32.Filesystem.Path]::GetLongPath()` method.
