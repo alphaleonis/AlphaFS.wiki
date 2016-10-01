@@ -1,0 +1,53 @@
+**Long Path Usage**
+
+There is nothing special you need to do, to enable _long path_ usage.
+<br />Long paths are automatically enabled by AlphaFS when the appropriate long path prefix is applied, such as : `\\?\` or `\\?\UNC\`
+
+Most AlphaFS methods support long paths, please look here to see [methods without long path support](https://github.com/alphaleonis/AlphaFS/wiki/Methods-without-long-path-support.).
+
+C#
+
+    // Will all be handled as a long path by AlphaFS.
+    Alphaleonis.Win32.Filesystem.File.Delete("C:\Data\test.txt");
+    Alphaleonis.Win32.Filesystem.File.Delete("\\?\C:\Data\test.txt");
+    Alphaleonis.Win32.Filesystem.File.Delete("\\host\c$\Data\test.txt");
+    Alphaleonis.Win32.Filesystem.File.Delete("\\?\UNC\host\c$\Data\test.txt");
+
+
+PowerShell
+
+    PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Data\test.txt')
+    PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('\\?\UNC\host\c$\Data\test.txt')
+
+
+<br />**Minimize Get FullPath and Path Validation**
+<br />When a method is executed, the given path to the file or folder is first resolved to get the full path.
+<br />After that, numerous checks are applied to make sure that the supplied path is a valid path that can be used by the method.
+<br />Of course this all happens in the blink of an eye and you will never notice any delays. You can however reduce these checks and thus increasing the overall speed of your script or application.
+
+If you are going to apply multiple actions on a file or folder, (create, get attributes, copy, delete, ...)
+you can either create a `FileInfo()` or `DirectoryInfo()` object and use this instance to do most of the processing, or you can make use of the `PathFormat` parameter.
+
+Some methods support the [PathFormat](http://alphafs.alphaleonis.com/doc/2.1/api/html/5E9EE47E.htm) parameter,
+to see if a method supports the `PathFormat`, simple do this:
+
+    PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete
+
+    OverloadDefinitions
+    -------------------
+    static void Delete(string path)
+    static void Delete(string path, bool ignoreReadOnly, Alphaleonis.Win32.Filesystem.PathFormat pathFormat)
+    static void Delete(string path, bool ignoreReadOnly)
+
+We see that the second overload supports the `PathFormat` parameter, now let's use this:
+
+    PS C:\> $longPath = [Alphaleonis.Win32.Filesystem.Path]::GetLongPath('\\host\c$\Data\test.txt')`
+    PS C:\> $longPath
+    \\?\UNC\host\c$\Data\test.txt
+
+Now we supply the long path variable to the AlphaFS method:
+
+    PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete($longPath, $True, [Alphaleonis.Win32.Filesystem.PathFormat]::LongFullPath)
+
+And that's it! AlphaFS sees the `LongFullPath` parameter and automatically skips full path resolving and
+path validation checks; these have already been applied when using the `[Alphaleonis.Win32.Filesystem.Path]::GetLongPath()` method.
