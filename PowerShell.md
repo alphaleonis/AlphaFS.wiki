@@ -83,7 +83,7 @@ To see all overloaded methods of a particular method:
 
 
 <br />**Example: Get a FileSystemEntryInfo object of a file**
-<br />This is the most powerful method for file information!
+<br />This is the most powerful method to retrieve file or folder information!
 
     # Get a FileSystemEntryInfo object of a file.
     PS C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir + '\notepad.exe')
