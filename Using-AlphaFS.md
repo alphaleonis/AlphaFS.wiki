@@ -39,7 +39,7 @@ to see if a method supports the `PathFormat`, simple do this:
     static void Delete(string path, bool ignoreReadOnly, Alphaleonis.Win32.Filesystem.PathFormat pathFormat)
     static void Delete(string path, bool ignoreReadOnly)
 
-We see that the second overload supports the `PathFormat` parameter, now let's use this:
+We see that the second overload supports the `PathFormat` parameter, now let's use it:
 
     PS C:\> $longPath = [Alphaleonis.Win32.Filesystem.Path]::GetLongPath('\\host\c$\Data\test.txt')`
     PS C:\> $longPath
