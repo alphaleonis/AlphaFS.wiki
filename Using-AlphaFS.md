@@ -39,15 +39,16 @@ to see if a method supports the `PathFormat`, simple do this:
     static void Delete(string path, bool ignoreReadOnly, Alphaleonis.Win32.Filesystem.PathFormat pathFormat)
     static void Delete(string path, bool ignoreReadOnly)
 
-We see that the second overload supports the `PathFormat` parameter, now let's use it:
+We see that the second overload supports the `PathFormat` parameter, now let's use it.
+First, we create a long path and store it in a variabele.
 
     PS C:\> $longPath = [Alphaleonis.Win32.Filesystem.Path]::GetLongPath('\\host\c$\Data\test.txt')`
     PS C:\> $longPath
     \\?\UNC\host\c$\Data\test.txt
 
-Now we supply the long path variable to the AlphaFS method:
+Second, we supply the long path variable to the AlphaFS method:
 
     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete($longPath, $True, [Alphaleonis.Win32.Filesystem.PathFormat]::LongFullPath)
 
-And that's it! AlphaFS sees the `LongFullPath` parameter and automatically skips full path resolving and
+And that's it, AlphaFS sees the `LongFullPath` parameter and automatically skips full path resolving and
 path validation checks; these have already been applied when using the `[Alphaleonis.Win32.Filesystem.Path]::GetLongPath()` method.
