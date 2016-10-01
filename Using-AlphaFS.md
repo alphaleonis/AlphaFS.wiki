@@ -60,4 +60,4 @@ The `EnumerateDirectories()` and `GetDirectories()` methods differ as follows: W
 before the whole collection is returned; when you use `GetDirectories()`, you must wait for the whole array of names to be returned before you can access the array.
 
 So, the big real-life difference: `GetXxx()` methods will fill up your memory with the entire array!
-Therefore, when you are working with many files and directories, `EnumerateDirectories()` can be more efficient.
+Therefore, when you are working with many files and directories, `EnumerateXxx()` can be more efficient.
