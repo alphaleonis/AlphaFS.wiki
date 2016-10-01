@@ -46,6 +46,21 @@ website: [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
     CreateDirectory                  Method     static Alphaleonis.Win32.Filesystem.DirectoryInfo CreateDirectory(string...
     ...
 
+
+To see all overloaded methods of a particular method:
+
+    PS C:\> [Alphaleonis.Win32.Filesystem.Directory]::Copy
+
+    OverloadDefinitions
+    -------------------
+    static void Copy(string sourcePath, string destinationPath)
+    static void Copy(string sourcePath, string destinationPath, Alphaleonis.Win32.Filesystem.PathFormat pathFormat)
+    static void Copy(string sourcePath, string destinationPath, bool overwrite)
+    static void Copy(string sourcePath, string destinationPath, bool overwrite, Alphaleonis.Win32.Filesystem.PathFormat pathFormat)
+    static void Copy(string sourcePath, string destinationPath, Alphaleonis.Win32.Filesystem.CopyOptions copyOptions)
+    static void Copy(string sourcePath, string destinationPath, Alphaleonis.Win32.Filesystem.CopyOptions copyOptions, Alphaleonis.Win32.Filesystem.PathFormat pathFormat)
+    ...
+
 <br />**AlphaFS References**
 
     # Call the CreateDirectory() method from the Directory class.
