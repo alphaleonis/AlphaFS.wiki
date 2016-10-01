@@ -23,7 +23,7 @@ PowerShell
 <br />**Minimize Get FullPath and Path Validation**
 <br />When a method is executed, the given path to the file or folder is first resolved to get the full path.
 <br />After that, numerous checks are applied to make sure that the supplied path is a valid path that can be used by the method.
-<br />Of course this all happens in the blink of an eye and you will never notice any delays. You can however reduce these checks and thus increasing the overall speed of your script or application.
+<br />Of course this all happens in the blink of an eye and you will never notice any delays. You can however reduce these checks and thus increase the overall speed of your script or application.
 
 If you are going to apply multiple actions on a file or folder, (create, get attributes, copy, delete, ...)
 you can either create a `FileInfo()` or `DirectoryInfo()` object and use this instance to do most of the processing, or you can make use of the `PathFormat` parameter.
