@@ -8,7 +8,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />**PowerShell: Import Module**
 
     # Load AlphaFS (Method 1).
-    PS C:\> Import-Module -Name 'C:\AlphaFS\AlphaFS.dll'
+    PS C:\> Import-Module -Name 'C:\AlphaFS 2.1\Lib\Net4.0\AlphaFS.dll'
 
     # Load AlphaFS (Method 2).
     # Returns a System.Reflection.Assembly instance.
