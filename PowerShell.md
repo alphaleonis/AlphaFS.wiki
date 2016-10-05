@@ -5,6 +5,15 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />Also, make sure you use the correct .NET version of the AlphaFS.dll file.
 
 
+<br />**PowerShell: Get the used .NET version**
+
+    PS C:\Users\jjangli> $PSVersionTable.CLRVersion
+
+    Major  Minor  Build  Revision
+    -----  -----  -----  --------
+    4      0      30319  42000
+
+
 <br />**PowerShell: Import Module**
 
     # Load AlphaFS (Method 1).
