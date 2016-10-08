@@ -61,3 +61,20 @@ before the whole collection is returned; when you use `GetDirectories()`, you mu
 
 So, the big real-life difference: `GetXxx()` methods will fill up your memory with the entire array!
 Therefore, when you are working with many files and directories, `EnumerateXxx()` can be more efficient.
+
+
+<br />**Example of using Transactions (TxF)**
+
+    using (TransactionScope ts = new TransactionScope(TransactionScopeOption.RequiresNew))
+    {
+        // KernelTransaction is in AlphaFS
+        KernelTransaction kt = new KernelTransaction(Transaction.Current);
+
+        // Append "hello" to text file named "text.txt"
+        Alphaleonis.Win32.Filesystem.File.WriteAllText(kt, "text.txt", "hello");
+
+        // No text appended because exception will be thrown
+        throw new Exception("oops");
+
+        ts.Complete();
+    }
