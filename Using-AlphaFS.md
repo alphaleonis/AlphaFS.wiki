@@ -65,10 +65,10 @@ Therefore, when you are working with many files and directories, `EnumerateXxx()
 
 <br />**Example of using Transactions (TxF)**
 
-    using (TransactionScope ts = new TransactionScope(TransactionScopeOption.RequiresNew))
+    using (var ts = new TransactionScope(TransactionScopeOption.RequiresNew))
     {
-        // KernelTransaction is in AlphaFS
-        KernelTransaction kt = new KernelTransaction(Transaction.Current);
+        // KernelTransaction is in AlphaFS.
+        var kt = new KernelTransaction(Transaction.Current);
 
         // Append "hello" to text file named "text.txt"
         Alphaleonis.Win32.Filesystem.File.WriteAllText(kt, "text.txt", "hello");
