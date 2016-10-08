@@ -73,7 +73,7 @@ Therefore, when you are working with many files and directories, `EnumerateXxx()
         // Append "hello" to text file named "text.txt"
         Alphaleonis.Win32.Filesystem.File.WriteAllText(kt, "text.txt", "hello");
 
-        // No text appended because exception will be thrown
+        // No text appended because exception will be thrown.
         throw new Exception("oops");
 
         ts.Complete();
