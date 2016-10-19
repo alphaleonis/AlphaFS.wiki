@@ -21,7 +21,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 
     # Load AlphaFS (Method 2).
     # Returns a System.Reflection.Assembly instance.
-    PS C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS\AlphaFS.dll')
+    PS C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS 2.1\Lib\Net4.0\AlphaFS.dll')
     PS C:\> $assembly
 
     GAC    Version        Location
