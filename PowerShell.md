@@ -26,7 +26,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 
     GAC    Version        Location
     ---    -------        --------
-    False  v4.0.30319     C:\AlphaFS\AlphaFS.dll
+    False  v4.0.30319     C:\AlphaFS 2.1\Lib\Net4.0\AlphaFS.dll
 
 <br />**AlphaFS Class**
 <br />Some AlphaFS classes to use in PowerShell:
