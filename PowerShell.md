@@ -7,7 +7,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 
 <br />**PowerShell: Get the currently used .NET version**
 
-    PS C:\Users\jjangli> $PSVersionTable.CLRVersion
+    PS C:\> $PSVersionTable.CLRVersion
 
     Major  Minor  Build  Revision
     -----  -----  -----  --------
