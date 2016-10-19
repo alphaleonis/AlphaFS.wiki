@@ -5,7 +5,7 @@ Make sure that AlphaFS.dll is not blocked (due to archive download).
 <br />Also, make sure you use the correct .NET version of the AlphaFS.dll file.
 
 
-<br />**PowerShell: Get the used .NET version**
+<br />**PowerShell: Get the currently used .NET version**
 
     PS C:\Users\jjangli> $PSVersionTable.CLRVersion
 
