@@ -1,7 +1,7 @@
 **Long Path Usage**
 
 There is nothing special you need to do, to enable _long path_ usage.
-<br />Long paths are automatically enabled by AlphaFS when the appropriate long path prefix is applied, such as : `\\?\` or `\\?\UNC\`
+<br />Long paths are automatically enabled by AlphaFS whether or not the appropriate long path prefix is applied, such as : `\\?\` or `\\?\UNC\`
 
 Most AlphaFS methods support long paths, please look here to see [methods without long path support](https://github.com/alphaleonis/AlphaFS/wiki/Methods-without-long-path-support.).
 
