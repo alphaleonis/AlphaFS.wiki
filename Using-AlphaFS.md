@@ -1,11 +1,15 @@
 **Long Path Usage**
 
-There is nothing special you need to do, to enable _long path_ usage.
-<br />Long paths are automatically enabled by AlphaFS whether or not the appropriate long path prefix is applied, such as : `\\?\` or `\\?\UNC\`
+AlphaFS automatically enables long path support for its methods.
+<br />This means you never have to fiddle again with long path prefixes such as : `\\?\` or `\\?\UNC\`
 
 Most AlphaFS methods support long paths, please look here to see [methods without long path support](https://github.com/alphaleonis/AlphaFS/wiki/Methods-without-long-path-support.).
 
-C#
+
+<br/>**C#**
+
+AlphaFS is a **true** drop-in replacement, this means that replacing the statement: `using System.IO` with:
+<br />`using Alphaleonis.Win32.Filesystem` is sufficient to use AlphaFS!
 
     // Will all be handled as a long path by AlphaFS.
     Alphaleonis.Win32.Filesystem.File.Delete("C:\Data\test.txt");
@@ -14,7 +18,10 @@ C#
     Alphaleonis.Win32.Filesystem.File.Delete("\\?\UNC\host\c$\Data\test.txt");
 
 
-PowerShell
+<br />**PowerShell**
+
+To enable AlphaFS from PowerShell, an: `Import-Dll -Name 'C:\Path-to-AlphaFS.dll'` is needed first.
+<br />AlphaFS methods can be accessed in the following manner:
 
     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Data\test.txt')
     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('\\?\UNC\host\c$\Data\test.txt')
