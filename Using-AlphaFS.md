@@ -21,7 +21,7 @@ AlphaFS is a **true** drop-in replacement, meaning that replacing the statement:
 <br />**PowerShell**
 
 To enable AlphaFS from PowerShell, an: `Import-Dll -Name 'C:\Path-to-AlphaFS.dll'` is needed first.
-<br />AlphaFS methods can be accessed in the following manner:
+AlphaFS methods can be accessed in the following manner:
 
     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('C:\Data\test.txt')
     PS C:\> [Alphaleonis.Win32.Filesystem.File]::Delete('\\?\UNC\host\c$\Data\test.txt')
