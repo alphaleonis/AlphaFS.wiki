@@ -8,8 +8,8 @@ Most AlphaFS methods support long paths, please look here to see [methods withou
 
 <br/>**C#**
 
-AlphaFS is a **true** drop-in replacement, this means that replacing the statement: `using System.IO` with:
-<br />`using Alphaleonis.Win32.Filesystem` is sufficient to use AlphaFS!
+AlphaFS is a **true** drop-in replacement, meaning that replacing the statement: `using System.IO` with:
+`using Alphaleonis.Win32.Filesystem` is enough to use AlphaFS!
 
     // Will all be handled as a long path by AlphaFS.
     Alphaleonis.Win32.Filesystem.File.Delete("C:\Data\test.txt");
