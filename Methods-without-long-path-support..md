@@ -8,7 +8,7 @@
 `Shell32.GetFileIcon()`
 `Shell32.GetFileInfo()`
 
-<br />**The following AlphaFS methods with long path support, MSDN confirmed to work on Windows 10, version 1607**
+<br />**The following AlphaFS methods, with long path support, will work on Windows 10, version 1607**
 
 `Directory.CurrentDirectory` `Directory.SetCurrentDirectory`
 
