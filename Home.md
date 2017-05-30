@@ -13,8 +13,8 @@ View results of AlphaFS methods regarding [[path retrieval|Path Retrieval]].
 ### PowerShell
 Some examples of how to [[use AlphaFS from PowerShell|PowerShell]].
 
-### Using AlphaFS
-A "getting started" with [[AlphaFS|Using-AlphaFS]].
+### Using AlphaFS from code.
+A brief "getting started" with [[AlphaFS|Using-AlphaFS]].
 
 ## Contributing
 For the developers of AlphaFS itself there are some [[Contribution Guidelines]] to follow.
