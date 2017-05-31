@@ -228,6 +228,6 @@ lots of other useful information:
 	#022	ReparsePointTag   = [None]
 
 
-Most properties are lazy loading and cached. Call the `directoryInfo.Refresh()` or `fileInfo.Refresh()` instance method to update the information.
+Most properties are lazy loading and cached. Call the `directoryInfo.Refresh()` or `fileInfo.Refresh()` instance method to update the information. There also exists the `FileSystemEntryInfo.RefreshEntryInfo()` instance method.
 
 At your disposal there are two more static methods you can use to obtain a `FileSystemEntryInfo` instance to a file or folder: `File.GetFileSystemEntryInfo()` and `Directory.EnumerateFileSystemEntries()`.
