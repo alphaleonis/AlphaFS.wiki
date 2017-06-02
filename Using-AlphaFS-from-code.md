@@ -5,17 +5,22 @@ AlphaFS automatically enables long path support for its methods.
 
 Most AlphaFS methods support long paths, please look here to see [methods without long path support](https://github.com/alphaleonis/AlphaFS/wiki/Methods-without-long-path-support.).
 
-
-<br/>**C#**
-
-AlphaFS is a **true** drop-in replacement, meaning that replacing the statement: `using System.IO` with:
-`using Alphaleonis.Win32.Filesystem` is enough to use AlphaFS!
-
     // Will all be handled as a long path by AlphaFS.
     Alphaleonis.Win32.Filesystem.File.Delete("C:\Data\test.txt");
     Alphaleonis.Win32.Filesystem.File.Delete("\\?\C:\Data\test.txt");
     Alphaleonis.Win32.Filesystem.File.Delete("\\host\c$\Data\test.txt");
     Alphaleonis.Win32.Filesystem.File.Delete("\\?\UNC\host\c$\Data\test.txt");
+
+
+<br/>**C#**
+
+AlphaFS provides a namespace: `Alphaleonis.Win32.Filesystem` containing a number of classes. Most notable are replications of the `System.IO.Path`, `System.IO.File`, `System.IO.FileInfo`, `System.IO.Directory` and `System.IO.DirectoryInfo`.
+
+So if you only use these `System.IO` classes, it is just a matter of replacing:
+ `using System.IO`
+with
+`using Alphaleonis.Win32.Filesystem`
+which makes AlphaFS a **true** drop-in replacement.
 
 
 <br />**PowerShell**
