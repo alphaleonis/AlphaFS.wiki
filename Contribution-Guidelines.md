@@ -6,6 +6,10 @@ AlphaFS is a library that replicates the well-known interfaces and style of clas
 
 ## Naming
 
+### Settings for Tabs and Spaces
+* **X DO NOT** use tabs in files (use spaces)
+* **√ DO** use an indentation level of three (3) spaces.
+
 ### General Naming Conventions
 
 * **√ DO** choose easily readable identifier names.
