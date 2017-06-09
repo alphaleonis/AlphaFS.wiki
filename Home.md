@@ -1,4 +1,4 @@
-## Documentation
+### Documentation
 Documentation and more information can be found at [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
 
 ### Differences compared to System.IO
