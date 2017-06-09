@@ -2,7 +2,7 @@
 Documentation and more information can be found at [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
 
 ### Differences compared to System.IO
-[[Differences compared to System.IO|Differences-compared-to-System.IO]]
+A list of AlphaFS methods [[that behave slightly different than System.IO|Differences-compared-to-System.IO]].
 
 ### Methods Without Long Path Support
 A list of AlphaFS methods [[without long path support|Methods-without-long-path-support.]].
