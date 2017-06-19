@@ -1,9 +1,11 @@
-**Long Path Usage**
+**Long Path**
 
 AlphaFS automatically enables long path support for its methods.
 <br />This means you never have to fiddle again with long path prefixes such as : `\\?\` or `\\?\UNC\`
 
 Most AlphaFS methods support long paths, please look here to see [methods without long path support](https://github.com/alphaleonis/AlphaFS/wiki/Methods-without-long-path-support.).
+
+<br />**Usage:**
 
     // Will all be handled as a long path by AlphaFS.
     Alphaleonis.Win32.Filesystem.File.Delete("C:\Data\test.txt");
