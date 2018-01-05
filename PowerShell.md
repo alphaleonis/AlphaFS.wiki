@@ -319,7 +319,7 @@ Example Copy() Exception (missing source directory):
 
 
     # AlphaFS DriveInfo()
-    PS C:\> $driveInfo = [Alphaleonis.Win32.Filesystem.DriveInfo]('C:')
+    PS C:\> $driveInfo = [Alphaleonis.Win32.Filesystem.DriveInfo]('C')
     PS C:\> $driveInfo
 
     AvailableFreeSpace    : 681691701248
