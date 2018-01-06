@@ -322,38 +322,68 @@ Example Copy() Exception (missing source directory):
     PS C:\> $driveInfo = [Alphaleonis.Win32.Filesystem.DriveInfo]('C')
     PS C:\> $driveInfo
 
-    AvailableFreeSpace    : 681691701248
-    DriveFormat           : NTFS
-    DriveType             : Fixed
-    IsReady               : True
-    Name                  : C:\
-    RootDirectory         : C:\
-    TotalFreeSpace        : 681691701248
-    TotalSize             : 749786361856
-    VolumeLabel           : Windows8
-    DiskSpaceInfo         : C:\
-    DosDeviceName         : \Device\HarddiskVolume1
-    IsDosDeviceSubstitute : False
-    IsUnc                 : False
-    IsVolume              : True
-    VolumeInfo            : \\?\Volume{13207682-a5e5-11e4-8ba4-806e6f6e6963}\
+    AvailableFreeSpace    = [22910414848]
+    DiskSpaceInfo         = [C:\]
+    DosDeviceName         = [C:]
+    DriveFormat           = [NTFS]
+    DriveType             = [Fixed]
+    IsDosDeviceSubstitute = [False]
+    IsReady               = [True]
+    IsUnc                 = [False]
+    IsVolume              = [True]
+    Name                  = [C:\]
+    RootDirectory         = [C:\]
+    TotalFreeSpace        = [22910414848]
+    TotalSize             = [96079966208]
+    VolumeInfo            = [\\?\Volume{657d4f85-1da2-478a-946a-318c99706878}\]
+    VolumeLabel           = [System]
 
     PS C:\> $driveInfo.DiskSpaceInfo
 
-    AvailableFreeSpacePercent  : 90.93%
-    AvailableFreeSpaceUnitSize : 634.94 GB
-    ClusterSize                : 4096
-    DriveName                  : C:\
-    TotalSizeUnitSize          : 698.29 GB
-    UsedSpacePercent           : 9.07%
-    UsedSpaceUnitSize          : 63.36 GB
-    FreeBytesAvailable         : 681759399936
-    TotalNumberOfBytes         : 749786361856
-    TotalNumberOfFreeBytes     : 681759399936
-    BytesPerSector             : 512
-    NumberOfFreeClusters       : 166445166
-    SectorsPerCluster          : 8
-    TotalNumberOfClusters      : 183053311
+    AvailableFreeSpacePercent  = [23.85%]
+    AvailableFreeSpaceUnitSize = [21.34 GB]
+    BytesPerSector             = [512]
+    ClusterSize                = [4096]
+    DriveName                  = [C:\]
+    FreeBytesAvailable         = [22910414848]
+    NumberOfFreeClusters       = [5593363]
+    SectorsPerCluster          = [8]
+    TotalNumberOfBytes         = [96079966208]
+    TotalNumberOfClusters      = [23457023]
+    TotalNumberOfFreeBytes     = [22910414848]
+    TotalSizeUnitSize          = [89.48 GB]
+    UsedSpacePercent           = [76.15%]
+    UsedSpaceUnitSize          = [68.14 GB]
+
+    PS C:\> $driveInfo.VolumeInfo
+
+    CasePreservedNames         = [True]
+    CaseSensitiveSearch        = [True]
+    Compression                = [True]
+    DirectAccess               = [False]
+    FileSystemName             = [NTFS]
+    FullPath                   = [C:\]
+    Guid                       = [\\?\Volume{657d4f85-1da2-478a-946a-318c99706878}\]
+    MaximumComponentLength     = [255]
+    Name                       = [System]
+    NamedStreams               = [True]
+    PersistentAcls             = [True]
+    ReadOnlyVolume             = [False]
+    SequentialWriteOnce        = [False]
+    SerialNumber               = [1686851484]
+    SupportsEncryption         = [True]
+    SupportsExtendedAttributes = [True]
+    SupportsHardLinks          = [True]
+    SupportsObjectIds          = [True]
+    SupportsOpenByFileId       = [True]
+    SupportsRemoteStorage      = [False]
+    SupportsReparsePoints      = [True]
+    SupportsSparseFiles        = [True]
+    SupportsTransactions       = [True]
+    SupportsUsnJournal         = [True]
+    UnicodeOnDisk              = [True]
+    VolumeIsCompressed         = [False]
+    VolumeQuotas               = [True]
 
 
     # Get the next available free drive letter (the example returns "E").
