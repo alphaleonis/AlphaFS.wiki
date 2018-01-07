@@ -186,7 +186,7 @@ AlphaFS fully supports the .NET `DirectoryInfo` and `FileInfo classes`, and some
 
 
 
-<br />Both `DirectoryInfo` and `FileInfo` contain the `FileSystemEntryInfo` property containing
+<br />Both `DirectoryInfo` and `FileInfo` contain the `EntryInfo` property containing
 lots of other useful information:
 
 	Instance: [Alphaleonis.Win32.Filesystem.FileSystemEntryInfo]
