@@ -109,28 +109,35 @@ To see all overloaded methods of a particular method:
     
     PS C:\> $fsei
 
-    AlternateFileName :
-    Attributes        : Archive
-    CreationTime      : 1/27/2015 2:23:20 PM
-    CreationTimeUtc   : 1/27/2015 1:23:20 PM
-    FileName          : notepad.exe
-    FileSize          : 221184
-    FullPath          : C:\WINDOWS\notepad.exe
-    IsCompressed      : False
-    IsHidden          : False
-    IsDirectory       : False
-    IsEncrypted       : False
-    IsMountPoint      : False
-    IsOffline         : False
-    IsReadOnly        : False
-    IsReparsePoint    : False
-    IsSymbolicLink    : False
-    LastAccessTime    : 1/27/2015 2:23:20 PM
-    LastAccessTimeUtc : 1/27/2015 1:23:20 PM
-    LastWriteTime     : 10/29/2014 3:16:10 AM
-    LastWriteTimeUtc  : 10/29/2014 2:16:10 AM
-    LongFullPath      : \\?\C:\WINDOWS\notepad.exe
-    ReparsePointTag   : None
+    AlternateFileName   = []
+    Attributes          = [Archive]
+    CreationTime        = [22-8-2013 13:00:13]
+    CreationTimeUtc     = [22-8-2013 11:00:13]
+    FileName            = [notepad.exe]
+    FileSize            = [217600]
+    FullPath            = [C:\Windows\System32\notepad.exe]
+    IsArchive           = [True]
+    IsCompressed        = [False]
+    IsDevice            = [False]
+    IsDirectory         = [False]
+    IsEncrypted         = [False]
+    IsHidden            = [False]
+    IsMountPoint        = [False]
+    IsNormal            = [False]
+    IsNotContentIndexed = [False]
+    IsOffline           = [False]
+    IsReadOnly          = [False]
+    IsReparsePoint      = [False]
+    IsSparseFile        = [False]
+    IsSymbolicLink      = [False]
+    IsSystem            = [False]
+    IsTemporary         = [False]
+    LastAccessTime      = [22-8-2013 13:00:13]
+    LastAccessTimeUtc   = [22-8-2013 11:00:13]
+    LastWriteTime       = [22-8-2013 13:00:12]
+    LastWriteTimeUtc    = [22-8-2013 11:00:12]
+    LongFullPath        = [\\?\C:\Windows\System32\notepad.exe]
+    ReparsePointTag     = [None]
    
 <br />**Example: Get a FileSystemEntryInfo object of a directory**
 
@@ -138,28 +145,35 @@ To see all overloaded methods of a particular method:
     PS C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
     PS C:\> $fsei
 
-    AlternateFileName :
-    Attributes        : Directory
-    CreationTime      : 8/22/2013 3:36:15 PM
-    CreationTimeUtc   : 8/22/2013 1:36:15 PM
-    FileName          : Windows
-    FileSize          : 0
-    FullPath          : C:\WINDOWS
-    IsCompressed      : False
-    IsHidden          : False
-    IsDirectory       : True
-    IsEncrypted       : False
-    IsMountPoint      : False
-    IsOffline         : False
-    IsReadOnly        : False
-    IsReparsePoint    : False
-    IsSymbolicLink    : False
-    LastAccessTime    : 2/2/2015 3:18:34 PM
-    LastAccessTimeUtc : 2/2/2015 2:18:34 PM
-    LastWriteTime     : 2/2/2015 3:18:34 PM
-    LastWriteTimeUtc  : 2/2/2015 2:18:34 PM
-    LongFullPath      : \\?\C:\WINDOWS
-    ReparsePointTag   : None
+    AlternateFileName   = []
+    Attributes          = [Directory]
+    CreationTime        = [22-8-2013 15:36:16]
+    CreationTimeUtc     = [22-8-2013 13:36:16]
+    FileName            = [Windows]
+    FileSize            = [0]
+    FullPath            = [C:\Windows]
+    IsArchive           = [False]
+    IsCompressed        = [False]
+    IsDevice            = [False]
+    IsDirectory         = [True]
+    IsEncrypted         = [False]
+    IsHidden            = [False]
+    IsMountPoint        = [False]
+    IsNormal            = [False]
+    IsNotContentIndexed = [False]
+    IsOffline           = [False]
+    IsReadOnly          = [False]
+    IsReparsePoint      = [False]
+    IsSparseFile        = [False]
+    IsSymbolicLink      = [False]
+    IsSystem            = [False]
+    IsTemporary         = [False]
+    LastAccessTime      = [12-1-2018 15:54:39]
+    LastAccessTimeUtc   = [12-1-2018 14:54:39]
+    LastWriteTime       = [12-1-2018 15:54:39]
+    LastWriteTimeUtc    = [12-1-2018 14:54:39]
+    LongFullPath        = [\\?\C:\Windows]
+    ReparsePointTag     = [None]
 
 <br />**Example: Get a DirectoryInfo object of a directory**
 
