@@ -225,7 +225,7 @@ For overall performance improvement, use the ```Directory.EnumerateXxx()``` vers
 and avoid using ```Directory.GetFileSystemEntries/GetDirectories/GetFiles``` functions.
 When you are working with many files and/or directories, the ```Directory.EnumerateXxx()``` methods
 can be more efficient.
-<br /><br />Also take a look at: `Enumerate-FileSystemEntryInfos.ps1`, located in the PowerShell folder of this project.
+<br /><br />Also take a look at: [Enumerate-FileSystemEntryInfos.ps1](https://github.com/alphaleonis/AlphaFS/blob/develop/PowerShell/Enumerate-FileSystemEntryInfos.ps1), located in the PowerShell folder of this project.
 
 
 <br />**Example: Copy a directory recursively**
