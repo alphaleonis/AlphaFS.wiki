@@ -1,4 +1,4 @@
-# Creating a new major release
+# Creating the release
 
 * Create a new branch named `release/2.2` for example from the "develop" branch (if a major release), or from "master" branch if a minor bug-fix release.
 * Update the version number in `AlphaFS.nuspec`
