@@ -1,4 +1,4 @@
-<br />**AlphaFS PowerShell Scripts**
+**AlphaFS PowerShell Scripts**
 
 [`Copy-DirectoryWithProgress.ps1`](https://github.com/alphaleonis/AlphaFS/blob/master/PowerShell/Copy-DirectoryWithProgress.ps1)
 <br />_Copies an existing file to a new file. Overwriting a file of the same name is allowed._
