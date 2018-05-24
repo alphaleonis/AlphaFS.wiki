@@ -1,4 +1,12 @@
-<br />**Unblock AlphaFS.dll**
+<br />**AlphaFS PowerShell Scripts**
+<br />[`Copy-DirectoryWithProgress.ps1`](https://github.com/alphaleonis/AlphaFS/blob/master/PowerShell/Copy-DirectoryWithProgress.ps1)
+<br />[`Copy-FileWithProgress.ps1`](https://github.com/alphaleonis/AlphaFS/blob/master/PowerShell/Copy-FileWithProgress.ps1)
+<br />[`Enumerate-FileSystemEntryInfos.ps1`](https://github.com/alphaleonis/AlphaFS/blob/master/PowerShell/Enumerate-FileSystemEntryInfos.ps1)
+
+
+
+
+<br />**Getting started**
 
 Make sure that AlphaFS.dll is not blocked, due to archive download.
 <br />Check: File Properties > Details and click button/checkmark "Unblock" if shown.
@@ -20,16 +28,16 @@ Make sure that AlphaFS.dll is not blocked, due to archive download.
 <br />**PowerShell: Import Module**
 
     # Load AlphaFS (Method 1).
-    PS C:\> Import-Module -Name 'C:\AlphaFS 2.1\Lib\Net4.0\AlphaFS.dll'
+    PS C:\> Import-Module -Name 'C:\AlphaFS 2.2\Lib\Net4.0\AlphaFS.dll'
 
     # Load AlphaFS (Method 2).
     # Returns a System.Reflection.Assembly instance.
-    PS C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS 2.1\Lib\Net4.0\AlphaFS.dll')
+    PS C:\> $assembly = [Reflection.Assembly]::LoadFile('C:\AlphaFS 2.2\Lib\Net4.0\AlphaFS.dll')
     PS C:\> $assembly
 
     GAC    Version        Location
     ---    -------        --------
-    False  v4.0.30319     C:\AlphaFS 2.1\Lib\Net4.0\AlphaFS.dll
+    False  v4.0.30319     C:\AlphaFS 2.2\Lib\Net4.0\AlphaFS.dll
 
 <br />**AlphaFS Class**
 <br />Some AlphaFS classes to use in PowerShell:
@@ -225,7 +233,6 @@ For overall performance improvement, use the ```Directory.EnumerateXxx()``` vers
 and avoid using ```Directory.GetFileSystemEntries/GetDirectories/GetFiles``` functions.
 When you are working with many files and/or directories, the ```Directory.EnumerateXxx()``` methods
 can be more efficient.
-<br /><br />Also take a look at: [Enumerate-FileSystemEntryInfos.ps1](https://github.com/alphaleonis/AlphaFS/blob/master/PowerShell/Enumerate-FileSystemEntryInfos.ps1), located in the PowerShell folder of this project.
 
 
 <br />**Example: Copy a directory recursively**
