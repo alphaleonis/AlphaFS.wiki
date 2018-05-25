@@ -45,6 +45,9 @@ Make sure that AlphaFS.dll is not blocked, due to archive download.
 A plethora of functions (methods) is available, check the documentation at the
 website: [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
 
+For code samples on how to use all this, please check out the [C# unit tests](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest).
+
+
     # Show static methods from Directory class.
     PS C:\> [Alphaleonis.Win32.Filesystem.Directory] | gm -Static -MemberType Method
 
