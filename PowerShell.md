@@ -50,7 +50,7 @@ The [Host Class](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.Unit
 <br />Although the tests are written in C#, the generic syntax also applies to PowerShell.
 
 
-<br />**Example**
+<br />**Examples**
 
     # Show static methods from Directory class.
     PS C:\> [Alphaleonis.Win32.Filesystem.Directory] | gm -Static -MemberType Method
