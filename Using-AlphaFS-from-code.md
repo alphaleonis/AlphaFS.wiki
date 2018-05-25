@@ -13,14 +13,6 @@ Most AlphaFS methods support long paths, please look here to see [methods withou
     Alphaleonis.Win32.Filesystem.File.Delete("\\host\c$\Data\test.txt");
     Alphaleonis.Win32.Filesystem.File.Delete("\\?\UNC\host\c$\Data\test.txt");
 
-
-<br/>**AlphaFS Example Code**
-
-For sample code, please take a look at the numerous [C# unit tests (integration tests)](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest).
-The [Host Class](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest/AlphaFS%20Host%20Class) is also worth a peek.
-<br />Although the tests are written in C#, the generic syntax also applies to PowerShell.
-
-
 <br/>**C#**
 
 AlphaFS provides a namespace: `Alphaleonis.Win32.Filesystem` containing a number of classes. Most notable are replications of the `System.IO.Path`, `System.IO.File`, `System.IO.FileInfo`, `System.IO.Directory` and `System.IO.DirectoryInfo`.
