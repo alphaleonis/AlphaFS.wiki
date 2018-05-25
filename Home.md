@@ -1,8 +1,12 @@
-### [[Get started with AlphaFS and PowerShell|PowerShell]].
+### [[Get started with AlphaFS and PowerShell.|PowerShell]]
 
-### [[Using AlphaFS from code (C# / PowerShell)|Using AlphaFS from code]].
+### [[Using AlphaFS from code (C# / PowerShell).|Using AlphaFS from code]]
 
-Enjoying AlphaFS? Please share with us your experience here: [#143](https://github.com/alphaleonis/AlphaFS/issues/143)
+### [AlphaFS Unit/Intergration tests as sample code.](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest)
+
+The [Host Class](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest/AlphaFS%20Host%20Class) is also worth a peek. The tests are written in C# but can easily be used from PowerShell.
+
+<br />Enjoying AlphaFS? Please share with us your experience here: [#143](https://github.com/alphaleonis/AlphaFS/issues/143)
 
 ##
 
