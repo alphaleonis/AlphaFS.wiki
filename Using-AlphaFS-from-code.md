@@ -17,6 +17,7 @@ Most AlphaFS methods support long paths, please look here to see [methods withou
 <br/>**AlphaFS Example Code**
 
 For sample code, please take a look at the numerous [C# unit tests (integration tests)](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest).
+The [Host Class](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest/AlphaFS%20Host%20Class) is also worth a peek.
 <br />Although the tests are written in C#, the generic syntax also applies to PowerShell.
 
 
