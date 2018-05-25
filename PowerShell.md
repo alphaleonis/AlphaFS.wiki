@@ -45,7 +45,8 @@ Make sure that AlphaFS.dll is not blocked, due to archive download.
 A plethora of functions (methods) is available, check the documentation at the
 website: [http://alphafs.alphaleonis.com](http://alphafs.alphaleonis.com)
 
-For code samples on how to use all this, please check out the [C# unit tests (integration tests)](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest).
+For some example code you can take a look at numerous C# unit tests (integration tests).
+Although the tests are written in C#, the generic syntax also applies to PowerShell.
 
 
     # Show static methods from Directory class.
