@@ -1,8 +1,6 @@
-### PowerShell
-Some examples of how to [[use AlphaFS from PowerShell|PowerShell]].
+### [[Get started with AlphaFS and PowerShell|PowerShell]].
 
-### Using AlphaFS from code (C# / PowerShell)
-A brief "getting started" with [[AlphaFS|Using AlphaFS from code]].
+### [[Using AlphaFS from code (C# / PowerShell)|Using AlphaFS from code]].
 
 ##
 
