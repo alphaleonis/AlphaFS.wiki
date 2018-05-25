@@ -5,9 +5,6 @@ Make sure that AlphaFS.dll is not blocked, due to archive [download](https://git
 <br />Also, make sure you use the correct .NET version of the AlphaFS.dll file.
 
 
-[Using AlphaFS from code](https://github.com/alphaleonis/AlphaFS/wiki/Using-AlphaFS-from-code)
-
-
 <br />**PowerShell: Get the currently used .NET version**
 
     PS C:\> $PSVersionTable.CLRVersion
