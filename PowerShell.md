@@ -1,7 +1,7 @@
 **Getting started**
 
-Make sure that AlphaFS.dll is not blocked, due to archive download.
-<br />Check: File Properties > Details and click button/checkmark "Unblock" if shown.
+Make sure that AlphaFS.dll is not blocked, due to archive [download](https://github.com/alphaleonis/AlphaFS/releases).
+<br />Check: _File Properties_ > _Details_ and click button/checkmark "**Unblock**" if shown.
 <br />Also, make sure you use the correct .NET version of the AlphaFS.dll file.
 
 
