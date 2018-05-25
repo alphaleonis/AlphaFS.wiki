@@ -1,5 +1,7 @@
 **Differences compared to System.IO**
 
+A list of AlphaFS methods that behave slightly different than `System.IO`.
+
 <br />**System.IO.Directory.Exists()**
 <br />`System.IO.Directory.Exists()` internally throws a `System.ArgumentException: Illegal characters in path` when encountering the long path notation: `\\?\` and returns `False`, even if the folder exists.
 AlphaFS returns `True` when the folder exists.
