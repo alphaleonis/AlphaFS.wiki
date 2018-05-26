@@ -19,4 +19,4 @@ Documentation and more information can be found at [http://alphafs.alphaleonis.c
 ### Contributing
 For the developers of AlphaFS itself there are some [[Contribution Guidelines]] to follow.
 
-Also see [[Create a new release]]
+Also see [[Create a new release]].
