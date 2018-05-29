@@ -4,7 +4,7 @@
 
 ### [[Using AlphaFS from code (C# / PowerShell).|Using AlphaFS from code]]
 
-### [AlphaFS Unit/Intergration tests as sample code.](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest)
+### [AlphaFS Unit/Integration tests as sample code.](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest)
 
 The tests are written in C# but can easily be used from PowerShell.
 <br />The [Host Class](https://github.com/alphaleonis/AlphaFS/tree/master/AlphaFS.UnitTest/AlphaFS%20Host%20Class) is also worth a peek.
