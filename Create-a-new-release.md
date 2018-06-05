@@ -5,6 +5,7 @@
 * Update the version numbers in `AssemblyVersionInfo.cs`
 * Update the version number ('Help file version') in `AlphaFS.Doc` (properties)
 * Update the copyright notice in `AlphaFS.Doc` (properties)
+* Update the `CHANGELOG.MD`: Version, Date, Issues (make sure to give credits)
 * Commit and push the changes.
 * From a developer command prompt, run `msbuild BuildRelease.proj` from the AlphaFS root directory.
 * If no errors occurred, the `Dist` directory under the AlphaFS root should now contain a zip-file with binaries as well as a nupkg file to upload to NuGet.
