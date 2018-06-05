@@ -1,7 +1,7 @@
 # Creating the release
 
 * Create a new branch named `release/2.2` for example from the "develop" branch (if a major release), or from "master" branch if a minor bug-fix release.
-* Update the version number in `AlphaFS.nuspec`
+* Update the version number and `releaseNotes` in `AlphaFS.nuspec`
 * Update the version numbers in `AssemblyVersionInfo.cs`
 * Update the version number ('Help file version') in `AlphaFS.Doc` (properties)
 * Update the copyright notice in `AlphaFS.Doc` (properties)
