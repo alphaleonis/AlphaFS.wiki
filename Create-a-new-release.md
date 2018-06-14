@@ -10,7 +10,7 @@
 * From a developer command prompt, run `msbuild BuildRelease.proj` from the AlphaFS root directory.
 * If no errors occurred, the `Dist` directory under the AlphaFS root should now contain a zip-file with binaries as well as a nupkg file to upload to NuGet.
 * Push your changes to GitHub.
-* Create a new release on GitHub.
+* Create a new release on GitHub, target master or develop, depending. Add the zip file.
 * Upload the `AlphaFS.XXX.nupkg` file from the Dist directory to NuGet.
 * Merge the Release-branch back down to the branch it originated from.
 * If a major release, merge develop to master and push.
