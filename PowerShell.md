@@ -150,7 +150,6 @@ To see all overloaded methods of a particular method:
     CreationTime        = [22-8-2013 15:36:16]
     CreationTimeUtc     = [22-8-2013 13:36:16]
     Extension           = []
-    FileName            = [notepad.exe]
     FileName            = [Windows]
     FileSize            = [0]
     FullPath            = [C:\Windows]
