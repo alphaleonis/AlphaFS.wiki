@@ -142,7 +142,7 @@ To see all overloaded methods of a particular method:
 <br />**Example: Get a FileSystemEntryInfo object of a directory**
 
     # Get a FileSystemEntryInfo object of a directory.
-    PS C:\> $fsei = [Alphaleonis.Win32.Filesystem.File]::GetFileSystemEntryInfo($Env:WinDir)
+    PS C:\> $fsei = [Alphaleonis.Win32.Filesystem.Directory]::GetFileSystemEntryInfo($Env:WinDir)
     PS C:\> $fsei
 
     AlternateFileName   = []
